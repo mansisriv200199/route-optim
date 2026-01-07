@@ -1,0 +1,114 @@
+[
+  {
+    "zone": 1,
+    "wards": "1, 2, 3, 4",
+    "baseline_vehicles": 23,
+    "optimized_vehicles": 17,
+    "vehicles_saved": 6,
+    "reduction_pct": 26.1
+  },
+  {
+    "zone": 2,
+    "wards": "5, 6, 8, 9, 19",
+    "baseline_vehicles": 26,
+    "optimized_vehicles": 19,
+    "vehicles_saved": 7,
+    "reduction_pct": 26.9
+  },
+  {
+    "zone": 3,
+    "wards": "10, 11, 12, 13, 14",
+    "baseline_vehicles": 23,
+    "optimized_vehicles": 17,
+    "vehicles_saved": 6,
+    "reduction_pct": 26.1
+  },
+  {
+    "zone": 4,
+    "wards": "7, 15, 16, 17, 18",
+    "baseline_vehicles": 25,
+    "optimized_vehicles": 18,
+    "vehicles_saved": 7,
+    "reduction_pct": 28.0
+  },
+  {
+    "zone": 5,
+    "wards": "20, 21, 22, 23, 24",
+    "baseline_vehicles": 20,
+    "optimized_vehicles": 17,
+    "vehicles_saved": 3,
+    "reduction_pct": 15.0
+  },
+  {
+    "zone": 6,
+    "wards": "25, 26, 27, 28, 46",
+    "baseline_vehicles": 29,
+    "optimized_vehicles": 21,
+    "vehicles_saved": 8,
+    "reduction_pct": 27.6
+  },
+  {
+    "zone": 7,
+    "wards": "30, 31, 32, 33, 34",
+    "baseline_vehicles": 22,
+    "optimized_vehicles": 16,
+    "vehicles_saved": 6,
+    "reduction_pct": 27.3
+  },
+  {
+    "zone": 8,
+    "wards": "40, 41, 42, 43, 64, 65",
+    "baseline_vehicles": 35,
+    "optimized_vehicles": 25,
+    "vehicles_saved": 10,
+    "reduction_pct": 28.6
+  },
+  {
+    "zone": 9,
+    "wards": "35, 36, 37, 38, 39",
+    "baseline_vehicles": 23,
+    "optimized_vehicles": 17,
+    "vehicles_saved": 6,
+    "reduction_pct": 26.1
+  },
+  {
+    "zone": 10,
+    "wards": "29, 44, 45, 47, 48",
+    "baseline_vehicles": 31,
+    "optimized_vehicles": 22,
+    "vehicles_saved": 9,
+    "reduction_pct": 29.0
+  },
+  {
+    "zone": 11,
+    "wards": "49, 50, 51, 52, 53",
+    "baseline_vehicles": 38,
+    "optimized_vehicles": 27,
+    "vehicles_saved": 11,
+    "reduction_pct": 28.9
+  },
+  {
+    "zone": 12,
+    "wards": "54, 55, 56, 57, 58",
+    "baseline_vehicles": 31,
+    "optimized_vehicles": 22,
+    "vehicles_saved": 9,
+    "reduction_pct": 29.0
+  },
+  {
+    "zone": 13,
+    "wards": "59, 60, 61, 62, 63",
+    "baseline_vehicles": 43,
+    "optimized_vehicles": 31,
+    "vehicles_saved": 12,
+    "reduction_pct": 27.9
+  },
+  {
+    "zone": 14,
+    "wards": "66, 67, 68, 69, 70",
+    "baseline_vehicles": 33,
+    "optimized_vehicles": 24,
+    "vehicles_saved": 9,
+    "reduction_pct": 27.3
+  }
+]

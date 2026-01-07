@@ -1,0 +1,9 @@
+__pycache__/
+*.DS_Store
+*.pyc
+
+# Optional: Ignore intermediate data if you only want code
+# output/zone_data/
+
+# Keep final results
+!output/final/

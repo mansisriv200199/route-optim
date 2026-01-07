@@ -1,0 +1,428 @@
+Zone,Original_Route,Optimized_Vehicle,Type,Baseline_Dist_km,Baseline_Time_min,Optimized_Dist_km,Optimized_Time_min
+4,Morning_MP04LC8575,Morning_MP04LC8575,Independent,5.75,128,5.75,128
+4,Morning_MP04GB3201,Morning_MP04GB3201,Independent,5.61,204,5.61,204
+4,Morning_MP04GB4562,Morning_MP04GB4562,Independent,5.00,145,5.00,145
+4,Morning_MP04LD1508,Morning_MP04LD1508,Independent,2.68,60,2.68,60
+4,Morning_MP04LC9720,Morning_MP04LC9720,Independent,5.17,113,5.17,113
+4,Morning_MP04LC9717,Morning_MP04LC9717,Independent,5.28,81,5.28,81
+4,Morning_MP04GB3196,Morning_MP04GB3196,Independent,3.18,92,3.18,92
+4,Morning_MP04LD0210,Morning_MP04LD0210,Independent,4.57,176,4.57,176
+4,Morning_MP04DB1305,Morning_MP04DB1305,Independent,4.02,111,4.02,111
+4,Morning_MP04LC8572,Morning_MP04LC8572,Independent,4.15,53,4.15,53
+4,Morning_MP04GB3318,Morning_MP04GB3318,Independent,3.30,79,3.30,79
+4,Morning_MP04GB3168,Zone 4 Merged Vehicle 1,Merged,7.36,113,Shared,Shared
+4,Morning_MP04GB3062,Zone 4 Merged Vehicle 2,Merged,6.19,163,Shared,Shared
+4,Morning_MP04LC8577,Zone 4 Merged Vehicle 3,Merged,1.85,58,Shared,Shared
+4,Morning_04_17_NR2,Zone 4 Merged Vehicle 4,Merged,5.04,96,Shared,Shared
+4,Morning_MP04GB3098,Zone 4 Merged Vehicle 5,Merged,6.28,144,Shared,Shared
+4,Morning_MP04DB0225,Zone 4 Merged Vehicle 1,Merged,5.32,93,Shared,Shared
+4,Morning_MP04LD0217,Zone 4 Merged Vehicle 6,Merged,3.52,104,Shared,Shared
+4,Morning_MP04LC9715,Zone 4 Merged Vehicle 7,Merged,2.85,59,Shared,Shared
+4,Morning_MP04GB4543,Zone 4 Merged Vehicle 5,Merged,10.33,198,Shared,Shared
+4,Morning_MP04GB3093,Zone 4 Merged Vehicle 6,Merged,3.47,61,Shared,Shared
+4,Morning_MP04GB3234,Zone 4 Merged Vehicle 7,Merged,4.74,102,Shared,Shared
+4,Morning_MP04GB3611,Zone 4 Merged Vehicle 2,Merged,4.57,97,Shared,Shared
+4,Morning_MP04GB3271,Zone 4 Merged Vehicle 3,Merged,3.54,112,Shared,Shared
+4,Morning_MP04GB3607,Zone 4 Merged Vehicle 4,Merged,4.35,112,Shared,Shared
+4,GROUP 1 AGGREGATE,Zone 4 Merged Vehicle 1,Merged Result,-,-,9.76,93
+4,GROUP 2 AGGREGATE,Zone 4 Merged Vehicle 2,Merged Result,-,-,15.51,134
+4,GROUP 3 AGGREGATE,Zone 4 Merged Vehicle 3,Merged Result,-,-,4.81,73
+4,GROUP 4 AGGREGATE,Zone 4 Merged Vehicle 4,Merged Result,-,-,8.57,99
+4,GROUP 5 AGGREGATE,Zone 4 Merged Vehicle 5,Merged Result,-,-,22.10,174
+4,GROUP 6 AGGREGATE,Zone 4 Merged Vehicle 6,Merged Result,-,-,8.77,80
+4,GROUP 7 AGGREGATE,Zone 4 Merged Vehicle 7,Merged Result,-,-,6.77,74
+5,Morning_MP04LC9719,Morning_MP04LC9719,Independent,3.94,65,3.94,65
+5,Morning_MP04LD0120,Morning_MP04LD0120,Independent,6.16,93,6.16,93
+5,Morning_MP04LC9722,Morning_MP04LC9722,Independent,3.99,65,3.99,65
+5,Morning_MP04LD0223,Morning_MP04LD0223,Independent,2.04,58,2.04,58
+5,Morning_MP04LC0386,Morning_MP04LC0386,Independent,3.83,103,3.83,103
+5,Morning_MP04GB4589,Morning_MP04GB4589,Independent,10.87,237,10.87,237
+5,Morning_MP04LC9722-D,Morning_MP04LC9722-D,Independent,2.94,73,2.94,73
+5,Morning_MP04LD4920,Morning_MP04LD4920,Independent,2.01,42,2.01,42
+5,Morning_MP04GB3615,Morning_MP04GB3615,Independent,2.64,66,2.64,66
+5,Morning_MP04LD4813,Morning_MP04LD4813,Independent,1.91,54,1.91,54
+5,Morning_MP04GB3275,Zone 5 Merged Vehicle 1,Merged,3.43,72,Shared,Shared
+5,DELETE,Zone 5 Merged Vehicle 6,Merged,1.22,68,Shared,Shared
+5,DELETE,Zone 5 Merged Vehicle 6,Merged,1.22,68,Shared,Shared
+5,Morning_MP04LC9723,Zone 5 Merged Vehicle 4,Merged,1.19,65,Shared,Shared
+5,Morning_MP04GB3067,Zone 5 Merged Vehicle 5,Merged,4.60,146,Shared,Shared
+5,DELETE,Zone 5 Merged Vehicle 6,Merged,1.22,68,Shared,Shared
+5,Morning_MP04GB3477,Zone 5 Merged Vehicle 7,Merged,5.33,105,Shared,Shared
+5,Morning_MP04DB0812,Zone 5 Merged Vehicle 5,Merged,2.98,121,Shared,Shared
+5,Morning_MP04GB3067,Zone 5 Merged Vehicle 5,Merged,4.60,146,Shared,Shared
+5,Morning_MP04LD1510,Zone 5 Merged Vehicle 6,Merged,3.75,98,Shared,Shared
+5,Morning_MP04LD0122,Zone 5 Merged Vehicle 3,Merged,3.25,102,Shared,Shared
+5,Morning_MP04GB3437,Zone 5 Merged Vehicle 1,Merged,3.05,47,Shared,Shared
+5,Morning_MP04GB3191,Zone 5 Merged Vehicle 7,Merged,10.88,222,Shared,Shared
+5,GROUP 1 AGGREGATE,Zone 5 Merged Vehicle 1,Merged Result,-,-,7.10,67
+5,GROUP 2 AGGREGATE,Zone 5 Merged Vehicle 2,Merged Result,-,-,4.27,58
+5,GROUP 3 AGGREGATE,Zone 5 Merged Vehicle 3,Merged Result,-,-,3.35,69
+5,GROUP 4 AGGREGATE,Zone 5 Merged Vehicle 4,Merged Result,-,-,4.36,82
+5,GROUP 5 AGGREGATE,Zone 5 Merged Vehicle 5,Merged Result,-,-,6.29,109
+5,GROUP 6 AGGREGATE,Zone 5 Merged Vehicle 6,Merged Result,-,-,3.88,69
+5,GROUP 7 AGGREGATE,Zone 5 Merged Vehicle 7,Merged Result,-,-,19.69,154
+6,Morning_MP04GB4559,Morning_MP04GB4559,Independent,5.53,118,5.53,118
+6,Morning_MP04LD0146,Morning_MP04LD0146,Independent,5.28,135,5.28,135
+6,Morning_MP04LD4826,Morning_MP04LD4826,Independent,5.94,122,5.94,122
+6,Morning_MP04GB3258,Morning_MP04GB3258,Independent,10.62,135,10.62,135
+6,Morning_06_28_NR2,Morning_06_28_NR2,Independent,3.85,154,3.85,154
+6,Morning_MP04GB4606,Morning_MP04GB4606,Independent,3.04,78,3.04,78
+6,Morning_MP04GB4548,Morning_MP04GB4548,Independent,30.25,602,30.25,602
+6,Morning_MP04GB4745,Morning_MP04GB4745,Independent,7.87,104,7.87,104
+6,Morning_MP04LD4825,Morning_MP04LD4825,Independent,6.17,153,6.17,153
+6,Morning_MP04LD0129,Morning_MP04LD0129,Independent,10.14,238,10.14,238
+6,Morning_MP04LD4917,Morning_MP04LD4917,Independent,6.54,98,6.54,98
+6,Morning_MP04GB3479,Morning_MP04GB3479,Independent,29.98,541,29.98,541
+6,Morning_MP04DB1453,Morning_MP04DB1453,Independent,7.89,148,7.89,148
+6,Morning_MP04GB3202,Zone 6 Merged Vehicle 1,Merged,8.25,165,Shared,Shared
+6,Morning_MP04GB3608,Zone 6 Merged Vehicle 2,Merged,6.28,146,Shared,Shared
+6,Morning_MP04GB3293,Zone 6 Merged Vehicle 3,Merged,4.28,77,Shared,Shared
+6,Morning_MP04GB3097,Zone 6 Merged Vehicle 4,Merged,5.78,93,Shared,Shared
+6,Morning_MP04GB3438,Zone 6 Merged Vehicle 5,Merged,19.51,323,Shared,Shared
+6,Morning_MP04GB3262,Zone 6 Merged Vehicle 5,Merged,27.96,865,Shared,Shared
+6,Morning_MP04GB3152,Zone 6 Merged Vehicle 2,Merged,6.47,148,Shared,Shared
+6,Morning_MP04GB2946,Zone 6 Merged Vehicle 6,Merged,6.19,170,Shared,Shared
+6,Morning_MP04GB3156,Zone 6 Merged Vehicle 7,Merged,6.62,177,Shared,Shared
+6,Morning_MP04LD0127,Zone 6 Merged Vehicle 8,Merged,2.32,35,Shared,Shared
+6,Morning_MP04LD0125,Zone 6 Merged Vehicle 3,Merged,2.71,43,Shared,Shared
+6,Morning_MP04LC9728,Zone 6 Merged Vehicle 4,Merged,4.68,115,Shared,Shared
+6,Morning_MP04LD1512,Zone 6 Merged Vehicle 6,Merged,3.82,73,Shared,Shared
+6,Morning_MP04LD1511,Zone 6 Merged Vehicle 8,Merged,4.34,155,Shared,Shared
+6,Morning_MP04LD1397,Zone 6 Merged Vehicle 1,Merged,4.79,75,Shared,Shared
+6,Morning_MP04LD0128,Zone 6 Merged Vehicle 7,Merged,3.48,93,Shared,Shared
+6,GROUP 1 AGGREGATE,Zone 6 Merged Vehicle 1,Merged Result,-,-,13.59,117
+6,GROUP 2 AGGREGATE,Zone 6 Merged Vehicle 2,Merged Result,-,-,13.09,124
+6,GROUP 3 AGGREGATE,Zone 6 Merged Vehicle 3,Merged Result,-,-,6.68,62
+6,GROUP 4 AGGREGATE,Zone 6 Merged Vehicle 4,Merged Result,-,-,9.33,98
+6,GROUP 5 AGGREGATE,Zone 6 Merged Vehicle 5,Merged Result,-,-,44.09,494
+6,GROUP 6 AGGREGATE,Zone 6 Merged Vehicle 6,Merged Result,-,-,14.42,123
+6,GROUP 7 AGGREGATE,Zone 6 Merged Vehicle 7,Merged Result,-,-,10.26,120
+6,GROUP 8 AGGREGATE,Zone 6 Merged Vehicle 8,Merged Result,-,-,7.99,85
+7,Morning_07_31_NR1,Morning_07_31_NR1,Independent,5.32,92,5.32,92
+7,Morning_MP04LC9730,Morning_MP04LC9730,Independent,16.46,264,16.46,264
+7,Morning_MP04GB3606,Morning_MP04GB3606,Independent,6.24,117,6.24,117
+7,Morning_MP04GB4569,Morning_MP04GB4569,Independent,6.17,169,6.17,169
+7,Morning_MP04LC8561,Morning_MP04LC8561,Independent,11.23,226,11.23,226
+7,Morning_MP04GB3083,Morning_MP04GB3083,Independent,5.94,183,5.94,183
+7,Morning_MP04GB3369,Morning_MP04GB3369,Independent,6.74,246,6.74,246
+7,Morning_08_34_NR2,Morning_08_34_NR2,Independent,2.60,64,2.60,64
+7,Morning_MP04LD0130,Morning_MP04LD0130,Independent,7.61,108,7.61,108
+7,Morning_MP04LD0132,Morning_MP04LD0132,Independent,4.40,69,4.40,69
+7,Morning_MP04LD1529,Zone 7 Merged Vehicle 1,Merged,5.30,91,Shared,Shared
+7,Morning_MP04GB3276,Zone 7 Merged Vehicle 2,Merged,11.06,223,Shared,Shared
+7,Morning_MP04GB3190,Zone 7 Merged Vehicle 3,Merged,6.26,92,Shared,Shared
+7,Morning_MP04GB3165,Zone 7 Merged Vehicle 4,Merged,3.30,85,Shared,Shared
+7,Morning_MP04GB3316,Zone 7 Merged Vehicle 3,Merged,5.33,131,Shared,Shared
+7,Morning_MP04GB3393,Zone 7 Merged Vehicle 5,Merged,3.71,70,Shared,Shared
+7,Morning_MP04GB3609,Zone 7 Merged Vehicle 4,Merged,4.55,97,Shared,Shared
+7,Morning_08_33_NR2,Zone 7 Merged Vehicle 2,Merged,5.20,78,Shared,Shared
+7,Morning_MP04LD0131,Zone 7 Merged Vehicle 6,Merged,7.98,148,Shared,Shared
+7,Morning_MP04GB4595,Zone 7 Merged Vehicle 6,Merged,7.71,129,Shared,Shared
+7,Morning_MP04LC9732,Zone 7 Merged Vehicle 1,Merged,9.30,179,Shared,Shared
+7,Morning_MP04GB4541,Zone 7 Merged Vehicle 5,Merged,6.58,108,Shared,Shared
+7,GROUP 1 AGGREGATE,Zone 7 Merged Vehicle 1,Merged Result,-,-,16.00,138
+7,GROUP 2 AGGREGATE,Zone 7 Merged Vehicle 2,Merged Result,-,-,21.47,134
+7,GROUP 3 AGGREGATE,Zone 7 Merged Vehicle 3,Merged Result,-,-,11.35,106
+7,GROUP 4 AGGREGATE,Zone 7 Merged Vehicle 4,Merged Result,-,-,8.14,88
+7,GROUP 5 AGGREGATE,Zone 7 Merged Vehicle 5,Merged Result,-,-,7.72,75
+7,GROUP 6 AGGREGATE,Zone 7 Merged Vehicle 6,Merged Result,-,-,15.95,123
+8,Morning_Introduce,Morning_Introduce,Independent,6.33,131,6.33,131
+8,Morning_MP04GB3612,Morning_MP04GB3612,Independent,9.25,169,9.25,169
+8,Morning_MP04GB3192,Morning_MP04GB3192,Independent,13.01,181,13.01,181
+8,Morning_MPO4GB4585,Morning_MPO4GB4585,Independent,9.83,173,9.83,173
+8,Morning_MP04LD7883,Morning_MP04LD7883,Independent,12.46,249,12.46,249
+8,Morning_MP04LC9643,Morning_MP04LC9643,Independent,17.28,314,17.28,314
+8,Morning_MP04GB4542,Morning_MP04GB4542,Independent,12.14,154,12.14,154
+8,Morning_MP04GB3236,Morning_MP04GB3236,Independent,8.75,201,8.75,201
+8,Morning_MP04LC8930,Morning_MP04LC8930,Independent,5.08,65,5.08,65
+8,Morning_MP04LD0179,Morning_MP04LD0179,Independent,6.06,103,6.06,103
+8,Morning_MP04GB4842,Morning_MP04GB4842,Independent,8.09,170,8.09,170
+8,Morning_MP04LD1545,Morning_MP04LD1545,Independent,4.17,88,4.17,88
+8,Morning_MP04GB3619,Morning_MP04GB3619,Independent,3.96,109,3.96,109
+8,Morning_MP04GB4553,Morning_MP04GB4553,Independent,6.55,117,6.55,117
+8,Morning_MP04LC9664,Morning_MP04LC9664,Independent,7.30,132,7.30,132
+8,Morning_MP04DB0215,Zone 8 Merged Vehicle 1,Merged,3.88,95,Shared,Shared
+8,Morning_MP04LD1534,Zone 8 Merged Vehicle 1,Merged,3.03,54,Shared,Shared
+8,Morning_MP04LD5270,Zone 8 Merged Vehicle 2,Merged,3.08,51,Shared,Shared
+8,Morning_MP04LD0164,Zone 8 Merged Vehicle 3,Merged,9.26,159,Shared,Shared
+8,Morning_MP04LD5511,Zone 8 Merged Vehicle 4,Merged,7.70,88,Shared,Shared
+8,Morning_MP04LD1538,Zone 8 Merged Vehicle 5,Merged,3.60,115,Shared,Shared
+8,Morning_MP04LC9640,Zone 8 Merged Vehicle 6,Merged,2.03,44,Shared,Shared
+8,Morning_MP04LC9641,Zone 8 Merged Vehicle 7,Merged,3.21,78,Shared,Shared
+8,Morning_MP04GB3617,Zone 8 Merged Vehicle 8,Merged,6.57,164,Shared,Shared
+8,Morning_MP04GB3279_D,Zone 8 Merged Vehicle 9,Merged,2.46,44,Shared,Shared
+8,Morning_MP04GB3197,Zone 8 Merged Vehicle 10,Merged,4.89,98,Shared,Shared
+8,Morning_MP04LD5512,Zone 8 Merged Vehicle 4,Merged,7.05,105,Shared,Shared
+8,Morning_MP04LD4915,Zone 8 Merged Vehicle 3,Merged,9.69,212,Shared,Shared
+8,Morning_MP04LD1531,Zone 8 Merged Vehicle 8,Merged,5.97,117,Shared,Shared
+8,Morning_08_42_NR4,Zone 8 Merged Vehicle 10,Merged,2.00,59,Shared,Shared
+8,Morning_MP04GB3162,Zone 8 Merged Vehicle 2,Merged,3.36,82,Shared,Shared
+8,Morning_MP04GB3484,Zone 8 Merged Vehicle 6,Merged,2.17,68,Shared,Shared
+8,Morning_MP04GB3279,Zone 8 Merged Vehicle 7,Merged,2.30,42,Shared,Shared
+8,Morning_MP04LD4823,Zone 8 Merged Vehicle 5,Merged,3.37,59,Shared,Shared
+8,Morning_MP04LD0141,Zone 8 Merged Vehicle 9,Merged,3.87,52,Shared,Shared
+8,GROUP 1 AGGREGATE,Zone 8 Merged Vehicle 1,Merged Result,-,-,5.89,72
+8,GROUP 2 AGGREGATE,Zone 8 Merged Vehicle 2,Merged Result,-,-,4.29,58
+8,GROUP 3 AGGREGATE,Zone 8 Merged Vehicle 3,Merged Result,-,-,17.92,175
+8,GROUP 4 AGGREGATE,Zone 8 Merged Vehicle 4,Merged Result,-,-,14.32,108
+8,GROUP 5 AGGREGATE,Zone 8 Merged Vehicle 5,Merged Result,-,-,6.50,80
+8,GROUP 6 AGGREGATE,Zone 8 Merged Vehicle 6,Merged Result,-,-,3.23,48
+8,GROUP 7 AGGREGATE,Zone 8 Merged Vehicle 7,Merged Result,-,-,6.17,63
+8,GROUP 8 AGGREGATE,Zone 8 Merged Vehicle 8,Merged Result,-,-,8.73,121
+8,GROUP 9 AGGREGATE,Zone 8 Merged Vehicle 9,Merged Result,-,-,5.24,51
+8,GROUP 10 AGGREGATE,Zone 8 Merged Vehicle 10,Merged Result,-,-,6.30,73
+9,Morning_MP04LD0138,Morning_MP04LD0138,Independent,6.66,136,6.66,136
+9,Morning_MP04LD4818,Morning_MP04LD4818,Independent,6.50,191,6.50,191
+9,Morning_MP04LD1536,Morning_MP04LD1536,Independent,4.51,110,4.51,110
+9,Morning_MP04GB3151,Morning_MP04GB3151,Independent,4.37,108,4.37,108
+9,Morning_MP04GB3483,Morning_MP04GB3483,Independent,3.56,54,3.56,54
+9,Morning_MP04GB3163,Morning_MP04GB3163,Independent,5.34,116,5.34,116
+9,Morning_MP04LC9637,Morning_MP04LC9637,Independent,4.92,113,4.92,113
+9,Morning_MP04LD4924,Morning_MP04LD4924,Independent,3.82,62,3.82,62
+9,Morning_MP04GB3085,Morning_MP04GB3085,Independent,3.54,121,3.54,121
+9,Morning_MP04GB3623,Morning_MP04GB3623,Independent,5.31,141,5.31,141
+9,Morning_MP04LD4809,Morning_MP04LD4809,Independent,2.75,67,2.75,67
+9,Morning_MP04LC8563,Zone 9 Merged Vehicle 1,Merged,5.30,88,Shared,Shared
+9,Morning_MP04LD1537,Zone 9 Merged Vehicle 2,Merged,2.82,38,Shared,Shared
+9,Morning_MP04LC9639,Zone 9 Merged Vehicle 3,Merged,0.95,32,Shared,Shared
+9,Morning_MP04GB3088,Zone 9 Merged Vehicle 4,Merged,5.12,110,Shared,Shared
+9,Morning_MP04GB3481,Zone 9 Merged Vehicle 5,Merged,5.08,138,Shared,Shared
+9,Morning_MP04LD0136,Zone 9 Merged Vehicle 6,Merged,5.84,166,Shared,Shared
+9,Morning_MP04GB3306,Zone 9 Merged Vehicle 2,Merged,3.58,80,Shared,Shared
+9,Morning_MP04GB3259,Zone 9 Merged Vehicle 1,Merged,7.88,213,Shared,Shared
+9,Morning_MP04LC4867,Zone 9 Merged Vehicle 4,Merged,6.76,176,Shared,Shared
+9,Morning_MP04GB3071,Zone 9 Merged Vehicle 3,Merged,2.58,138,Shared,Shared
+9,Morning_MP04LC4865,Zone 9 Merged Vehicle 5,Merged,2.87,90,Shared,Shared
+9,Morning_MP04LD4817,Zone 9 Merged Vehicle 6,Merged,5.41,156,Shared,Shared
+9,GROUP 1 AGGREGATE,Zone 9 Merged Vehicle 1,Merged Result,-,-,10.85,126
+9,GROUP 2 AGGREGATE,Zone 9 Merged Vehicle 2,Merged Result,-,-,5.01,57
+9,GROUP 3 AGGREGATE,Zone 9 Merged Vehicle 3,Merged Result,-,-,2.89,65
+9,GROUP 4 AGGREGATE,Zone 9 Merged Vehicle 4,Merged Result,-,-,10.56,122
+9,GROUP 5 AGGREGATE,Zone 9 Merged Vehicle 5,Merged Result,-,-,9.14,104
+9,GROUP 6 AGGREGATE,Zone 9 Merged Vehicle 6,Merged Result,-,-,14.08,153
+10,Morning_MP04LD4811,Morning_MP04LD4811,Independent,4.37,60,4.37,60
+10,Morning_MP04GB4551,Morning_MP04GB4551,Independent,5.20,88,5.20,88
+10,Morning_MP04LC9644,Morning_MP04LC9644,Independent,4.00,56,4.00,56
+10,Morning_MP04LD0126,Morning_MP04LD0126,Independent,4.80,84,4.80,84
+10,Morning_MP04GB3274,Morning_MP04GB3274,Independent,6.81,82,6.81,82
+10,Morning_MP04LC9726,Morning_MP04LC9726,Independent,4.32,71,4.32,71
+10,Morning_MP04LD0148,Morning_MP04LD0148,Independent,7.69,156,7.69,156
+10,Morning_MP04LC9729,Morning_MP04LC9729,Independent,4.99,75,4.99,75
+10,Morning_MP04GB3153,Morning_MP04GB3153,Independent,5.97,142,5.97,142
+10,Morning_MP04GB4558,Morning_MP04GB4558,Independent,4.42,110,4.42,110
+10,Morning_MP04DB1453,Morning_MP04DB1453,Independent,7.89,148,7.89,148
+10,Morning_MP04DB1320,Morning_MP04DB1320,Independent,4.26,149,4.26,149
+10,Morning_MP04GB3069,Morning_MP04GB3069,Independent,5.57,75,5.57,75
+10,Morning_MP04DB0216,Zone 10 Merged Vehicle 1,Merged,9.43,262,Shared,Shared
+10,Morning_MP04LD1533,Zone 10 Merged Vehicle 2,Merged,3.41,66,Shared,Shared
+10,Morning_MP04GB2948,Zone 10 Merged Vehicle 3,Merged,8.17,163,Shared,Shared
+10,Morning_MP04GB3295,Zone 10 Merged Vehicle 4,Merged,12.66,164,Shared,Shared
+10,Morning_MP04GB3620,Zone 10 Merged Vehicle 5,Merged,6.09,148,Shared,Shared
+10,Morning_MP04LC9645,Zone 10 Merged Vehicle 3,Merged,7.50,159,Shared,Shared
+10,Morning_MP04GB3091,Zone 10 Merged Vehicle 6,Merged,8.19,203,Shared,Shared
+10,Morning_MP04GB3394,Zone 10 Merged Vehicle 7,Merged,9.74,116,Shared,Shared
+10,Morning_MP04GB3494,Zone 10 Merged Vehicle 7,Merged,4.49,64,Shared,Shared
+10,Morning_MP04GB3057,Zone 10 Merged Vehicle 8,Merged,3.88,90,Shared,Shared
+10,Morning_MP04LC8567,Zone 10 Merged Vehicle 9,Merged,4.10,74,Shared,Shared
+10,Morning_MP04LD0169,Zone 10 Merged Vehicle 9,Merged,2.53,51,Shared,Shared
+10,Morning_MP04GB4597,Zone 10 Merged Vehicle 8,Merged,5.63,137,Shared,Shared
+10,Morning_MP04GB4598,Zone 10 Merged Vehicle 5,Merged,7.73,106,Shared,Shared
+10,Morning_Del_00426,Zone 10 Merged Vehicle 6,Merged,14.94,309,Shared,Shared
+10,Morning_08_47_NR2,Zone 10 Merged Vehicle 4,Merged,2.92,56,Shared,Shared
+10,Morning_MP04LD4816,Zone 10 Merged Vehicle 1,Merged,4.68,111,Shared,Shared
+10,Morning_MP04LD6286,Zone 10 Merged Vehicle 2,Merged,9.40,205,Shared,Shared
+10,GROUP 1 AGGREGATE,Zone 10 Merged Vehicle 1,Merged Result,-,-,15.62,148
+10,GROUP 2 AGGREGATE,Zone 10 Merged Vehicle 2,Merged Result,-,-,15.36,142
+10,GROUP 3 AGGREGATE,Zone 10 Merged Vehicle 3,Merged Result,-,-,14.25,149
+10,GROUP 4 AGGREGATE,Zone 10 Merged Vehicle 4,Merged Result,-,-,13.51,97
+10,GROUP 5 AGGREGATE,Zone 10 Merged Vehicle 5,Merged Result,-,-,11.81,110
+10,GROUP 6 AGGREGATE,Zone 10 Merged Vehicle 6,Merged Result,-,-,19.33,203
+10,GROUP 7 AGGREGATE,Zone 10 Merged Vehicle 7,Merged Result,-,-,11.10,89
+10,GROUP 8 AGGREGATE,Zone 10 Merged Vehicle 8,Merged Result,-,-,9.54,106
+10,GROUP 9 AGGREGATE,Zone 10 Merged Vehicle 9,Merged Result,-,-,4.06,50
+11,Morning_MP04GB3267,Morning_MP04GB3267,Independent,13.33,282,13.33,282
+11,Morning_MP04LD0151,Morning_MP04LD0151,Independent,5.59,102,5.59,102
+11,Morning_MP04GB3157,Morning_MP04GB3157,Independent,14.14,296,14.14,296
+11,Morning_MP04GB3391,Morning_MP04GB3391,Independent,16.37,307,16.37,307
+11,Morining_MP04LC9652,Morining_MP04LC9652,Independent,6.63,116,6.63,116
+11,Morning_MP04LD1513,Morning_MP04LD1513,Independent,9.61,112,9.61,112
+11,Morning_MP04GB4568,Morning_MP04GB4568,Independent,6.20,96,6.20,96
+11,Morning_MP04GB4603,Morning_MP04GB4603,Independent,9.33,179,9.33,179
+11,Morning_MP04GB3308,Morning_MP04GB3308,Independent,11.69,137,11.69,137
+11,Morning_MP04LD2668,Morning_MP04LD2668,Independent,5.02,124,5.02,124
+11,Morning_13_52_NR4,Morning_13_52_NR4,Independent,8.83,221,8.83,221
+11,Morning_13_53_NR5,Morning_13_53_NR5,Independent,7.20,253,7.20,253
+11,Morning_MP04LD4931,Morning_MP04LD4931,Independent,11.95,199,11.95,199
+11,Morning_MP04GB4615,Morning_MP04GB4615,Independent,17.45,171,17.45,171
+11,Morning_MP04LD6292,Morning_MP04LD6292,Independent,8.60,173,8.60,173
+11,Morning_MP04LD0150,Morning_MP04LD0150,Independent,5.37,146,5.37,146
+11,Morning_MP04GB3311,Zone 11 Merged Vehicle 1,Merged,5.25,65,Shared,Shared
+11,Morining_MP04GB3084,Zone 11 Merged Vehicle 2,Merged,20.63,390,Shared,Shared
+11,Morning_MP04DB1310,Zone 11 Merged Vehicle 3,Merged,8.20,165,Shared,Shared
+11,Morning_MP04LD0153,Zone 11 Merged Vehicle 4,Merged,16.36,449,Shared,Shared
+11,Morning_MP04LC8568,Zone 11 Merged Vehicle 5,Merged,9.05,229,Shared,Shared
+11,Morning_MP04GB3480,Zone 11 Merged Vehicle 6,Merged,5.45,87,Shared,Shared
+11,Morning_MP04LD0153R,Zone 11 Merged Vehicle 4,Merged,16.16,357,Shared,Shared
+11,Morning_MP04GB3486,Zone 11 Merged Vehicle 7,Merged,16.39,333,Shared,Shared
+11,Morning_MP04LD0152,Zone 11 Merged Vehicle 8,Merged,16.93,215,Shared,Shared
+11,Morning_MP04GB3482,Zone 11 Merged Vehicle 3,Merged,6.90,143,Shared,Shared
+11,Morning_MP04GB4704,Zone 11 Merged Vehicle 9,Merged,11.06,241,Shared,Shared
+11,Morning_07_51_NR1,Zone 11 Merged Vehicle 10,Merged,5.57,188,Shared,Shared
+11,Morning_07_51_NR4,Zone 11 Merged Vehicle 6,Merged,4.30,132,Shared,Shared
+11,Morning_MP04LD4921,Zone 11 Merged Vehicle 9,Merged,10.00,192,Shared,Shared
+11,Morning_MP04LC9653,Zone 11 Merged Vehicle 11,Merged,13.10,313,Shared,Shared
+11,Morning_MP04GB4701,Zone 11 Merged Vehicle 2,Merged,12.50,200,Shared,Shared
+11,Morning_MP04GB2947,Zone 11 Merged Vehicle 10,Merged,8.10,133,Shared,Shared
+11,Morning_MP04GB4699,Zone 11 Merged Vehicle 8,Merged,19.37,298,Shared,Shared
+11,Morning_MP04LD0149,Zone 11 Merged Vehicle 1,Merged,6.35,160,Shared,Shared
+11,Morning_13_53_NR4,Zone 11 Merged Vehicle 7,Merged,8.17,165,Shared,Shared
+11,Morning_D_MP04LC8568,Zone 11 Merged Vehicle 5,Merged,5.97,136,Shared,Shared
+11,Morning_MP04GB4640,Zone 11 Merged Vehicle 11,Merged,19.15,331,Shared,Shared
+11,GROUP 1 AGGREGATE,Zone 11 Merged Vehicle 1,Merged Result,-,-,9.68,102
+11,GROUP 2 AGGREGATE,Zone 11 Merged Vehicle 2,Merged Result,-,-,32.00,294
+11,GROUP 3 AGGREGATE,Zone 11 Merged Vehicle 3,Merged Result,-,-,13.08,137
+11,GROUP 4 AGGREGATE,Zone 11 Merged Vehicle 4,Merged Result,-,-,19.66,305
+11,GROUP 5 AGGREGATE,Zone 11 Merged Vehicle 5,Merged Result,-,-,9.60,147
+11,GROUP 6 AGGREGATE,Zone 11 Merged Vehicle 6,Merged Result,-,-,10.23,108
+11,GROUP 7 AGGREGATE,Zone 11 Merged Vehicle 7,Merged Result,-,-,31.99,259
+11,GROUP 8 AGGREGATE,Zone 11 Merged Vehicle 8,Merged Result,-,-,33.85,259
+11,GROUP 9 AGGREGATE,Zone 11 Merged Vehicle 9,Merged Result,-,-,24.02,223
+11,GROUP 10 AGGREGATE,Zone 11 Merged Vehicle 10,Merged Result,-,-,13.24,138
+11,GROUP 11 AGGREGATE,Zone 11 Merged Vehicle 11,Merged Result,-,-,25.24,285
+12,Morning_MP04GB3487,Morning_MP04GB3487,Independent,13.75,189,13.75,189
+12,Morning_MP04LD01540,Morning_MP04LD01540,Independent,5.09,102,5.09,102
+12,Morning_MP04DB1283,Morning_MP04DB1283,Independent,6.40,98,6.40,98
+12,Morning_MP04LC8565,Morning_MP04LC8565,Independent,12.05,281,12.05,281
+12,Morning_MP04GB3268,Morning_MP04GB3268,Independent,8.10,125,8.10,125
+12,Morning_MP04GB4651,Morning_MP04GB4651,Independent,7.94,176,7.94,176
+12,Morning_MP04LD4929,Morning_MP04LD4929,Independent,7.01,132,7.01,132
+12,Morning_MP04LD6297,Morning_MP04LD6297,Independent,5.30,105,5.30,105
+12,Morning_MP04GB3096,Morning_MP04GB3096,Independent,5.07,65,5.07,65
+12,Morning_13_55_NR4,Morning_13_55_NR4,Independent,8.67,230,8.67,230
+12,Morning_MP04GB3063,Morning_MP04GB3063,Independent,11.52,251,11.52,251
+12,Morning_MP04LD0154,Morning_MP04LD0154,Independent,16.17,205,16.17,205
+12,Morning_MP04LD0155,Morning_MP04LD0155,Independent,7.63,128,7.63,128
+12,Morning_MP04GB9656,Zone 12 Merged Vehicle 1,Merged,7.13,121,Shared,Shared
+12,Morning_MP04LC9657,Zone 12 Merged Vehicle 2,Merged,2.90,43,Shared,Shared
+12,Morning_MP04GB3267_D,Zone 12 Merged Vehicle 3,Merged,8.72,99,Shared,Shared
+12,Morning_MP04LC9655,Zone 12 Merged Vehicle 4,Merged,17.04,329,Shared,Shared
+12,Morning_MP04LD1543,Zone 12 Merged Vehicle 5,Merged,9.90,109,Shared,Shared
+12,Morning_MP04DB1457,Zone 12 Merged Vehicle 6,Merged,10.35,179,Shared,Shared
+12,Morning_MP04LC9654,Zone 12 Merged Vehicle 3,Merged,10.97,154,Shared,Shared
+12,Morning_MP04LD0157,Zone 12 Merged Vehicle 2,Merged,10.52,101,Shared,Shared
+12,Morning_MP04GB3260,Zone 12 Merged Vehicle 7,Merged,6.26,84,Shared,Shared
+12,Morning_MP04LC9656,Zone 12 Merged Vehicle 8,Merged,5.46,221,Shared,Shared
+12,Morning_13_55_NR2,Zone 12 Merged Vehicle 4,Merged,5.04,177,Shared,Shared
+12,Morning_MP04LD4922,Zone 12 Merged Vehicle 9,Merged,10.57,193,Shared,Shared
+12,Morning_MP04LD0144,Zone 12 Merged Vehicle 7,Merged,3.92,44,Shared,Shared
+12,Morning_MP04GB4607,Zone 12 Merged Vehicle 9,Merged,7.09,121,Shared,Shared
+12,Morning_MP04LD1541,Zone 12 Merged Vehicle 5,Merged,6.59,125,Shared,Shared
+12,Morning_MP04LD0156,Zone 12 Merged Vehicle 8,Merged,6.74,180,Shared,Shared
+12,Morning_MP04LD6298,Zone 12 Merged Vehicle 1,Merged,7.33,94,Shared,Shared
+12,Morning_MP04GB4614,Zone 12 Merged Vehicle 6,Merged,10.82,354,Shared,Shared
+12,GROUP 1 AGGREGATE,Zone 12 Merged Vehicle 1,Merged Result,-,-,5.66,77
+12,GROUP 2 AGGREGATE,Zone 12 Merged Vehicle 2,Merged Result,-,-,10.57,66
+12,GROUP 3 AGGREGATE,Zone 12 Merged Vehicle 3,Merged Result,-,-,19.91,118
+12,GROUP 4 AGGREGATE,Zone 12 Merged Vehicle 4,Merged Result,-,-,20.87,216
+12,GROUP 5 AGGREGATE,Zone 12 Merged Vehicle 5,Merged Result,-,-,12.68,106
+12,GROUP 6 AGGREGATE,Zone 12 Merged Vehicle 6,Merged Result,-,-,23.78,242
+12,GROUP 7 AGGREGATE,Zone 12 Merged Vehicle 7,Merged Result,-,-,8.10,65
+12,GROUP 8 AGGREGATE,Zone 12 Merged Vehicle 8,Merged Result,-,-,12.11,172
+12,GROUP 9 AGGREGATE,Zone 12 Merged Vehicle 9,Merged Result,-,-,15.55,138
+13,Morning_MP04GB4659,Morning_MP04GB4659,Independent,9.37,309,9.37,309
+13,Morning_MP04GB3087,Morning_MP04GB3087,Independent,10.16,157,10.16,157
+13,Morning_MP04LD6295,Morning_MP04LD6295,Independent,10.24,186,10.24,186
+13,Morning_MP04GB3161,Morning_MP04GB3161,Independent,8.07,130,8.07,130
+13,Morning_14_60_NR1,Morning_14_60_NR1,Independent,6.96,211,6.96,211
+13,Morning_MP04LD4820,Morning_MP04LD4820,Independent,5.54,92,5.54,92
+13,Morning_15_62_NR2Del,Morning_15_62_NR2Del,Independent,4.37,108,4.37,108
+13,Morning_MP04LD0160,Morning_MP04LD0160,Independent,9.42,195,9.42,195
+13,Morning_MP04GB5009,Morning_MP04GB5009,Independent,13.65,261,13.65,261
+13,Morning_MP04LC9661,Morning_MP04LC9661,Independent,5.65,147,5.65,147
+13,Morning_MP04LC9660,Morning_MP04LC9660,Independent,8.16,177,8.16,177
+13,Morning_15_63_30251,Morning_15_63_30251,Independent,21.46,245,21.46,245
+13,Morning_15_62_NR3,Morning_15_62_NR3,Independent,8.17,92,8.17,92
+13,Morning_MP04LD4923,Morning_MP04LD4923,Independent,5.04,100,5.04,100
+13,Morning_MP04GB2949,Morning_MP04GB2949,Independent,7.09,149,7.09,149
+13,Morning_MP04LD6302,Morning_MP04LD6302,Independent,8.42,309,8.42,309
+13,Morning_MP04LD0161,Morning_MP04LD0161,Independent,13.90,244,13.90,244
+13,Morning_MP04GB3266,Morning_MP04GB3266,Independent,5.04,123,5.04,123
+13,Morning_MP04GB4613,Morning_MP04GB4613,Independent,9.35,138,9.35,138
+13,Morning_MP04LD1546,Zone 13 Merged Vehicle 1,Merged,12.85,255,Shared,Shared
+13,Morning_MP04GB0161,Zone 13 Merged Vehicle 2,Merged,10.36,211,Shared,Shared
+13,Morning_MP04LC9662,Zone 13 Merged Vehicle 3,Merged,5.10,115,Shared,Shared
+13,Morning_MP04GB3317_D,Zone 13 Merged Vehicle 4,Merged,7.85,206,Shared,Shared
+13,Morning_MP04GB3266_D,Zone 13 Merged Vehicle 5,Merged,10.40,286,Shared,Shared
+13,Morning_MP04GB3488,Zone 13 Merged Vehicle 1,Merged,9.87,171,Shared,Shared
+13,Morning_MP04LD4827,Zone 13 Merged Vehicle 6,Merged,11.57,238,Shared,Shared
+13,Morning_MP04GB3072,Zone 13 Merged Vehicle 3,Merged,5.76,72,Shared,Shared
+13,Morning_MP04GB3228,Zone 13 Merged Vehicle 7,Merged,9.49,205,Shared,Shared
+13,Morning_MP04GB3166,Zone 13 Merged Vehicle 8,Merged,9.20,145,Shared,Shared
+13,Morning_MP04GB3265,Zone 13 Merged Vehicle 2,Merged,5.97,85,Shared,Shared
+13,Morning_MP04GB3430,Zone 13 Merged Vehicle 9,Merged,9.74,246,Shared,Shared
+13,Morning_MP04LC9659,Zone 13 Merged Vehicle 10,Merged,2.64,82,Shared,Shared
+13,Morning_MP04GB3442,Zone 13 Merged Vehicle 11,Merged,4.65,52,Shared,Shared
+13,Morning_MP04GB3485,Zone 13 Merged Vehicle 10,Merged,2.63,34,Shared,Shared
+13,Morning_MP04LD4916,Zone 13 Merged Vehicle 12,Merged,7.87,142,Shared,Shared
+13,Morning_MP04LD0163,Zone 13 Merged Vehicle 5,Merged,6.33,107,Shared,Shared
+13,Morning_MP04LC9663,Zone 13 Merged Vehicle 11,Merged,2.00,63,Shared,Shared
+13,Morning_MP04GB4643,Zone 13 Merged Vehicle 4,Merged,14.88,256,Shared,Shared
+13,Morning_MP04GB5010,Zone 13 Merged Vehicle 8,Merged,8.97,187,Shared,Shared
+13,Morning_15_62_NR4,Zone 13 Merged Vehicle 6,Merged,10.56,207,Shared,Shared
+13,Morning_MP04LD6296,Zone 13 Merged Vehicle 9,Merged,9.63,172,Shared,Shared
+13,Morning_MP04GB4836,Zone 13 Merged Vehicle 12,Merged,6.34,136,Shared,Shared
+13,Morning_MP04LD4928,Zone 13 Merged Vehicle 7,Merged,6.93,199,Shared,Shared
+13,GROUP 1 AGGREGATE,Zone 13 Merged Vehicle 1,Merged Result,-,-,23.70,210
+13,GROUP 2 AGGREGATE,Zone 13 Merged Vehicle 2,Merged Result,-,-,12.11,126
+13,GROUP 3 AGGREGATE,Zone 13 Merged Vehicle 3,Merged Result,-,-,11.36,96
+13,GROUP 4 AGGREGATE,Zone 13 Merged Vehicle 4,Merged Result,-,-,21.49,212
+13,GROUP 5 AGGREGATE,Zone 13 Merged Vehicle 5,Merged Result,-,-,19.14,166
+13,GROUP 6 AGGREGATE,Zone 13 Merged Vehicle 6,Merged Result,-,-,13.27,160
+13,GROUP 7 AGGREGATE,Zone 13 Merged Vehicle 7,Merged Result,-,-,17.33,182
+13,GROUP 8 AGGREGATE,Zone 13 Merged Vehicle 8,Merged Result,-,-,17.23,158
+13,GROUP 9 AGGREGATE,Zone 13 Merged Vehicle 9,Merged Result,-,-,17.36,181
+13,GROUP 10 AGGREGATE,Zone 13 Merged Vehicle 10,Merged Result,-,-,4.10,46
+13,GROUP 11 AGGREGATE,Zone 13 Merged Vehicle 11,Merged Result,-,-,13.82,67
+13,GROUP 12 AGGREGATE,Zone 13 Merged Vehicle 12,Merged Result,-,-,14.54,129
+14,Morning_MP04LD6290,Morning_MP04LD6290,Independent,3.90,70,3.90,70
+14,Morning_MP04GB3086,Morning_MP04GB3086,Independent,9.51,199,9.51,199
+14,Morning_MP04GB3432,Morning_MP04GB3432,Independent,7.62,132,7.62,132
+14,Morning_MP04GB4544,Morning_MP04GB4544,Independent,6.63,142,6.63,142
+14,Morning_MP04GB3314,Morning_MP04GB3314,Independent,9.07,147,9.07,147
+14,Morning_MP04LD0168,Morning_MP04LD0168,Independent,7.63,115,7.63,115
+14,Morning_MP04LC8570,Morning_MP04LC8570,Independent,7.99,150,7.99,150
+14,Morning_MP04GB3263,Morning_MP04GB3263,Independent,12.60,214,12.60,214
+14,Morning_MP04LD1542,Morning_MP04LD1542,Independent,7.59,188,7.59,188
+14,Morning_MP04GB4537,Morning_MP04GB4537,Independent,7.31,158,7.31,158
+14,Morning_MP04LD5271,Morning_MP04LD5271,Independent,7.53,178,7.53,178
+14,Morning_MP04LD0174,Morning_MP04LD0174,Independent,8.88,177,8.88,177
+14,Morning_MP04LD4814,Morning_MP04LD4814,Independent,6.75,133,6.75,133
+14,Morning_MP04LD5023,Morning_MP04LD5023,Independent,5.26,136,5.26,136
+14,Morning_MP04GB3440,Morning_MP04GB3440,Independent,8.21,183,8.21,183
+14,Morning_MP04GB4612,Zone 14 Merged Vehicle 1,Merged,3.96,106,Shared,Shared
+14,Morning_MP04LC9666,Zone 14 Merged Vehicle 2,Merged,10.22,151,Shared,Shared
+14,Morning_MP04GB3237,Zone 14 Merged Vehicle 3,Merged,4.07,69,Shared,Shared
+14,Morning_MP04GB3489,Zone 14 Merged Vehicle 4,Merged,9.09,126,Shared,Shared
+14,Morning_MP04GB4656,Zone 14 Merged Vehicle 5,Merged,3.82,69,Shared,Shared
+14,Morning_MP04GB3307,Zone 14 Merged Vehicle 6,Merged,4.95,86,Shared,Shared
+14,Morning_MP04LD0170,Zone 14 Merged Vehicle 7,Merged,4.29,70,Shared,Shared
+14,Morning_D_MP04GB3440,Zone 14 Merged Vehicle 7,Merged,4.93,85,Shared,Shared
+14,Morning_MP04GB4841,Zone 14 Merged Vehicle 8,Merged,4.19,61,Shared,Shared
+14,Morning_MP04LC9668,Zone 14 Merged Vehicle 9,Merged,14.07,274,Shared,Shared
+14,Morning_MP04DB1307,Zone 14 Merged Vehicle 1,Merged,5.98,74,Shared,Shared
+14,Morning_MP04LD0165,Zone 14 Merged Vehicle 9,Merged,9.21,165,Shared,Shared
+14,Morning_MP04GB3159,Zone 14 Merged Vehicle 6,Merged,2.80,37,Shared,Shared
+14,Morning_MP04GB4550,Zone 14 Merged Vehicle 3,Merged,3.66,59,Shared,Shared
+14,Morning_MP04LD1544,Zone 14 Merged Vehicle 2,Merged,8.50,168,Shared,Shared
+14,Morning_MP04LC9667,Zone 14 Merged Vehicle 8,Merged,5.72,145,Shared,Shared
+14,Morning_MP04LD0167,Zone 14 Merged Vehicle 5,Merged,3.80,79,Shared,Shared
+14,Morning_MP04GB3431,Zone 14 Merged Vehicle 4,Merged,10.92,246,Shared,Shared
+14,GROUP 1 AGGREGATE,Zone 14 Merged Vehicle 1,Merged Result,-,-,6.20,76
+14,GROUP 2 AGGREGATE,Zone 14 Merged Vehicle 2,Merged Result,-,-,15.57,143
+14,GROUP 3 AGGREGATE,Zone 14 Merged Vehicle 3,Merged Result,-,-,8.45,67
+14,GROUP 4 AGGREGATE,Zone 14 Merged Vehicle 4,Merged Result,-,-,17.03,172
+14,GROUP 5 AGGREGATE,Zone 14 Merged Vehicle 5,Merged Result,-,-,7.91,76
+14,GROUP 6 AGGREGATE,Zone 14 Merged Vehicle 6,Merged Result,-,-,5.36,58
+14,GROUP 7 AGGREGATE,Zone 14 Merged Vehicle 7,Merged Result,-,-,10.38,81
+14,GROUP 8 AGGREGATE,Zone 14 Merged Vehicle 8,Merged Result,-,-,7.13,86
+14,GROUP 9 AGGREGATE,Zone 14 Merged Vehicle 9,Merged Result,-,-,25.84,223

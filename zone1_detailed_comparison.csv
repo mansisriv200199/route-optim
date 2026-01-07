@@ -1,0 +1,35 @@
+Original_Route,Optimized_Vehicle,Type,Baseline_Dist_km,Baseline_Time_min,Optimized_Dist_km,Optimized_Time_min,Change_Dist_km,Change_Time_min
+Morning_MP04LC9702,Morning_MP04LC9702,Independent (Kept),8.02,109,8.02,109,0.00,0
+Morning_MP04GB4593,Morning_MP04GB4593,Independent (Kept),14.22,350,14.22,350,0.00,0
+Morning_MP04LD0201,Morning_MP04LD0201,Independent (Kept),7.56,140,7.56,140,0.00,0
+Morning_MP04LC9705,Morning_MP04LC9705,Independent (Kept),8.28,166,8.28,166,0.00,0
+Morning_MP04GB3272,Morning_MP04GB3272,Independent (Kept),15.77,259,15.77,259,0.00,0
+Morning_MP04GB8574,Morning_MP04GB8574,Independent (Kept),8.74,134,8.74,134,0.00,0
+Morning_MP04DB1316,Morning_MP04DB1316,Independent (Kept),21.38,280,21.38,280,0.00,0
+Morning_MP04LD0302,Morning_MP04LD0302,Independent (Kept),14.79,237,14.79,237,0.00,0
+Morning_MP04GB3610,Morning_MP04GB3610,Independent (Kept),22.89,284,22.89,284,0.00,0
+Morning_MP04GB3059,Morning_MP04GB3059,Independent (Kept),9.60,147,9.60,147,0.00,0
+Morning_MP04LC9703,Morning_MP04LC9703,Independent (Kept),10.46,135,10.46,135,0.00,0
+Morning_MP04GB3167,Merged Vehicle 1,Merged,8.01,115,11.63 (Shared),119 (Shared),See Group,See Group
+Morning_IW04LD1502,Merged Vehicle 2,Merged,6.79,120,14.57 (Shared),157 (Shared),See Group,See Group
+Morning_MP04GB3495,Merged Vehicle 1,Merged,5.75,72,11.63 (Shared),119 (Shared),See Group,See Group
+Morning_MP04LD0205,Merged Vehicle 3,Merged,3.49,62,15.46 (Shared),123 (Shared),See Group,See Group
+Morning_MP04LC9701,Merged Vehicle 4,Merged,3.88,49,24.12 (Shared),142 (Shared),See Group,See Group
+Morning_MP04GB3229,Merged Vehicle 3,Merged,5.64,77,15.46 (Shared),123 (Shared),See Group,See Group
+Morning_MP04LD1501,Merged Vehicle 4,Merged,8.56,121,24.12 (Shared),142 (Shared),See Group,See Group
+Morning_IW04GB3229,Merged Vehicle 3,Merged,4.30,127,15.46 (Shared),123 (Shared),See Group,See Group
+Morning_MP04GB3309,Merged Vehicle 2,Merged,9.45,125,14.57 (Shared),157 (Shared),See Group,See Group
+Morning_MP04LD1502,Merged Vehicle 2,Merged,3.80,149,14.57 (Shared),157 (Shared),See Group,See Group
+Morning_MP04GB3433,Merged Vehicle 4,Merged,3.91,69,24.12 (Shared),142 (Shared),See Group,See Group
+Morning_MP04GB4637,Merged Vehicle 5,Merged,17.25,299,20.55 (Shared),191 (Shared),See Group,See Group
+Morning_MP04LD0203,Merged Vehicle 6,Merged,4.51,77,9.53 (Shared),110 (Shared),See Group,See Group
+Morning_MP04GB3094,Merged Vehicle 1,Merged,2.95,64,11.63 (Shared),119 (Shared),See Group,See Group
+Morning_MP04DB1446,Merged Vehicle 6,Merged,8.07,89,9.53 (Shared),110 (Shared),See Group,See Group
+Morning_MP04LC9704,Merged Vehicle 6,Merged,6.10,97,9.53 (Shared),110 (Shared),See Group,See Group
+Morning_MP04GB4594,Merged Vehicle 5,Merged,9.03,145,20.55 (Shared),191 (Shared),See Group,See Group
+GROUP 1 TOTAL (3 routes),Merged Vehicle 1,Group Summary,16.71,-,11.63,-,-5.08,-
+GROUP 2 TOTAL (3 routes),Merged Vehicle 2,Group Summary,20.04,-,14.57,-,-5.47,-
+GROUP 3 TOTAL (3 routes),Merged Vehicle 3,Group Summary,13.44,-,15.46,-,2.02,-
+GROUP 4 TOTAL (3 routes),Merged Vehicle 4,Group Summary,16.35,-,24.12,-,7.77,-
+GROUP 5 TOTAL (2 routes),Merged Vehicle 5,Group Summary,26.28,-,20.55,-,-5.73,-
+GROUP 6 TOTAL (3 routes),Merged Vehicle 6,Group Summary,18.69,-,9.53,-,-9.16,-

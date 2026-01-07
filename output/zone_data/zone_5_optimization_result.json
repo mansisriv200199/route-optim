@@ -1,0 +1,2450 @@
+{
+  "routes": [
+    {
+      "vehicleLabel": "vehicle_0"
+    },
+    {
+      "vehicleIndex": 1,
+      "vehicleLabel": "vehicle_1",
+      "vehicleStartTime": "2026-01-05T06:00:00Z",
+      "vehicleEndTime": "2026-01-05T07:01:38Z",
+      "visits": [
+        {
+          "shipmentIndex": 24,
+          "startTime": "2026-01-05T06:00:00Z",
+          "detour": "0s",
+          "shipmentLabel": "zone5_point_24"
+        },
+        {
+          "shipmentIndex": 39,
+          "startTime": "2026-01-05T06:00:14Z",
+          "detour": "0s",
+          "shipmentLabel": "zone5_point_39"
+        },
+        {
+          "shipmentIndex": 88,
+          "startTime": "2026-01-05T06:00:36Z",
+          "detour": "13s",
+          "shipmentLabel": "zone5_point_88"
+        },
+        {
+          "shipmentIndex": 111,
+          "startTime": "2026-01-05T06:00:36Z",
+          "detour": "13s",
+          "shipmentLabel": "zone5_point_111"
+        },
+        {
+          "shipmentIndex": 132,
+          "startTime": "2026-01-05T06:01:03Z",
+          "detour": "11s",
+          "shipmentLabel": "zone5_point_132"
+        },
+        {
+          "shipmentIndex": 135,
+          "startTime": "2026-01-05T06:01:19Z",
+          "detour": "11s",
+          "shipmentLabel": "zone5_point_135"
+        },
+        {
+          "shipmentIndex": 133,
+          "startTime": "2026-01-05T06:01:19Z",
+          "detour": "11s",
+          "shipmentLabel": "zone5_point_133"
+        },
+        {
+          "shipmentIndex": 81,
+          "startTime": "2026-01-05T06:01:24Z",
+          "detour": "11s",
+          "shipmentLabel": "zone5_point_81"
+        },
+        {
+          "shipmentIndex": 118,
+          "startTime": "2026-01-05T06:01:41Z",
+          "detour": "10s",
+          "shipmentLabel": "zone5_point_118"
+        },
+        {
+          "shipmentIndex": 137,
+          "startTime": "2026-01-05T06:02:13Z",
+          "detour": "9s",
+          "shipmentLabel": "zone5_point_137"
+        },
+        {
+          "shipmentIndex": 138,
+          "startTime": "2026-01-05T06:02:33Z",
+          "detour": "44s",
+          "shipmentLabel": "zone5_point_138"
+        },
+        {
+          "shipmentIndex": 117,
+          "startTime": "2026-01-05T06:02:42Z",
+          "detour": "44s",
+          "shipmentLabel": "zone5_point_117"
+        },
+        {
+          "shipmentIndex": 124,
+          "startTime": "2026-01-05T06:03:08Z",
+          "detour": "44s",
+          "shipmentLabel": "zone5_point_124"
+        },
+        {
+          "shipmentIndex": 122,
+          "startTime": "2026-01-05T06:03:08Z",
+          "detour": "44s",
+          "shipmentLabel": "zone5_point_122"
+        },
+        {
+          "shipmentIndex": 123,
+          "startTime": "2026-01-05T06:03:27Z",
+          "detour": "62s",
+          "shipmentLabel": "zone5_point_123"
+        },
+        {
+          "shipmentIndex": 116,
+          "startTime": "2026-01-05T06:03:46Z",
+          "detour": "121s",
+          "shipmentLabel": "zone5_point_116"
+        },
+        {
+          "shipmentIndex": 136,
+          "startTime": "2026-01-05T06:03:46Z",
+          "detour": "121s",
+          "shipmentLabel": "zone5_point_136"
+        },
+        {
+          "shipmentIndex": 119,
+          "startTime": "2026-01-05T06:03:46Z",
+          "detour": "121s",
+          "shipmentLabel": "zone5_point_119"
+        },
+        {
+          "shipmentIndex": 82,
+          "startTime": "2026-01-05T06:04:30Z",
+          "detour": "173s",
+          "shipmentLabel": "zone5_point_82"
+        },
+        {
+          "shipmentIndex": 139,
+          "startTime": "2026-01-05T06:04:30Z",
+          "detour": "173s",
+          "shipmentLabel": "zone5_point_139"
+        },
+        {
+          "shipmentIndex": 134,
+          "startTime": "2026-01-05T06:05:44Z",
+          "detour": "301s",
+          "shipmentLabel": "zone5_point_134"
+        },
+        {
+          "shipmentIndex": 38,
+          "startTime": "2026-01-05T06:06:05Z",
+          "detour": "301s",
+          "shipmentLabel": "zone5_point_38"
+        },
+        {
+          "shipmentIndex": 140,
+          "startTime": "2026-01-05T06:06:26Z",
+          "detour": "291s",
+          "shipmentLabel": "zone5_point_140"
+        },
+        {
+          "shipmentIndex": 127,
+          "startTime": "2026-01-05T06:06:40Z",
+          "detour": "283s",
+          "shipmentLabel": "zone5_point_127"
+        },
+        {
+          "shipmentIndex": 156,
+          "startTime": "2026-01-05T06:06:53Z",
+          "detour": "280s",
+          "shipmentLabel": "zone5_point_156"
+        },
+        {
+          "shipmentIndex": 154,
+          "startTime": "2026-01-05T06:06:53Z",
+          "detour": "280s",
+          "shipmentLabel": "zone5_point_154"
+        },
+        {
+          "shipmentIndex": 128,
+          "startTime": "2026-01-05T06:07:04Z",
+          "detour": "279s",
+          "shipmentLabel": "zone5_point_128"
+        },
+        {
+          "shipmentIndex": 153,
+          "startTime": "2026-01-05T06:07:04Z",
+          "detour": "279s",
+          "shipmentLabel": "zone5_point_153"
+        },
+        {
+          "shipmentIndex": 151,
+          "startTime": "2026-01-05T06:07:04Z",
+          "detour": "279s",
+          "shipmentLabel": "zone5_point_151"
+        },
+        {
+          "shipmentIndex": 130,
+          "startTime": "2026-01-05T06:07:04Z",
+          "detour": "279s",
+          "shipmentLabel": "zone5_point_130"
+        },
+        {
+          "shipmentIndex": 129,
+          "startTime": "2026-01-05T06:07:27Z",
+          "detour": "277s",
+          "shipmentLabel": "zone5_point_129"
+        },
+        {
+          "shipmentIndex": 97,
+          "startTime": "2026-01-05T06:07:52Z",
+          "detour": "287s",
+          "shipmentLabel": "zone5_point_97"
+        },
+        {
+          "shipmentIndex": 96,
+          "startTime": "2026-01-05T06:08:12Z",
+          "detour": "287s",
+          "shipmentLabel": "zone5_point_96"
+        },
+        {
+          "shipmentIndex": 98,
+          "startTime": "2026-01-05T06:08:12Z",
+          "detour": "287s",
+          "shipmentLabel": "zone5_point_98"
+        },
+        {
+          "shipmentIndex": 8,
+          "startTime": "2026-01-05T06:08:48Z",
+          "detour": "394s",
+          "shipmentLabel": "zone5_point_8"
+        },
+        {
+          "shipmentIndex": 7,
+          "startTime": "2026-01-05T06:08:58Z",
+          "detour": "395s",
+          "shipmentLabel": "zone5_point_7"
+        },
+        {
+          "shipmentIndex": 51,
+          "startTime": "2026-01-05T06:09:13Z",
+          "detour": "392s",
+          "shipmentLabel": "zone5_point_51"
+        },
+        {
+          "shipmentIndex": 67,
+          "startTime": "2026-01-05T06:09:44Z",
+          "detour": "389s",
+          "shipmentLabel": "zone5_point_67"
+        },
+        {
+          "shipmentIndex": 46,
+          "startTime": "2026-01-05T06:09:44Z",
+          "detour": "389s",
+          "shipmentLabel": "zone5_point_46"
+        },
+        {
+          "shipmentIndex": 47,
+          "startTime": "2026-01-05T06:09:53Z",
+          "detour": "219s",
+          "shipmentLabel": "zone5_point_47"
+        },
+        {
+          "shipmentIndex": 43,
+          "startTime": "2026-01-05T06:09:55Z",
+          "detour": "247s",
+          "shipmentLabel": "zone5_point_43"
+        },
+        {
+          "shipmentIndex": 6,
+          "startTime": "2026-01-05T06:09:58Z",
+          "detour": "247s",
+          "shipmentLabel": "zone5_point_6"
+        },
+        {
+          "shipmentIndex": 5,
+          "startTime": "2026-01-05T06:10:18Z",
+          "detour": "247s",
+          "shipmentLabel": "zone5_point_5"
+        },
+        {
+          "shipmentIndex": 4,
+          "startTime": "2026-01-05T06:11:01Z",
+          "detour": "375s",
+          "shipmentLabel": "zone5_point_4"
+        },
+        {
+          "shipmentIndex": 3,
+          "startTime": "2026-01-05T06:11:18Z",
+          "detour": "409s",
+          "shipmentLabel": "zone5_point_3"
+        },
+        {
+          "shipmentIndex": 45,
+          "startTime": "2026-01-05T06:12:38Z",
+          "detour": "424s",
+          "shipmentLabel": "zone5_point_45"
+        },
+        {
+          "shipmentIndex": 44,
+          "startTime": "2026-01-05T06:13:08Z",
+          "detour": "429s",
+          "shipmentLabel": "zone5_point_44"
+        },
+        {
+          "shipmentIndex": 69,
+          "startTime": "2026-01-05T06:13:51Z",
+          "detour": "518s",
+          "shipmentLabel": "zone5_point_69"
+        },
+        {
+          "shipmentIndex": 176,
+          "startTime": "2026-01-05T06:15:04Z",
+          "detour": "517s",
+          "shipmentLabel": "zone5_point_176"
+        },
+        {
+          "shipmentIndex": 175,
+          "startTime": "2026-01-05T06:15:23Z",
+          "detour": "516s",
+          "shipmentLabel": "zone5_point_175"
+        },
+        {
+          "shipmentIndex": 177,
+          "startTime": "2026-01-05T06:15:23Z",
+          "detour": "516s",
+          "shipmentLabel": "zone5_point_177"
+        },
+        {
+          "shipmentIndex": 174,
+          "startTime": "2026-01-05T06:16:16Z",
+          "detour": "516s",
+          "shipmentLabel": "zone5_point_174"
+        },
+        {
+          "shipmentIndex": 178,
+          "startTime": "2026-01-05T06:17:27Z",
+          "detour": "606s",
+          "shipmentLabel": "zone5_point_178"
+        },
+        {
+          "shipmentIndex": 168,
+          "startTime": "2026-01-05T06:18:57Z",
+          "detour": "618s",
+          "shipmentLabel": "zone5_point_168"
+        },
+        {
+          "shipmentIndex": 169,
+          "startTime": "2026-01-05T06:19:12Z",
+          "detour": "611s",
+          "shipmentLabel": "zone5_point_169"
+        },
+        {
+          "shipmentIndex": 170,
+          "startTime": "2026-01-05T06:19:27Z",
+          "detour": "638s",
+          "shipmentLabel": "zone5_point_170"
+        },
+        {
+          "shipmentIndex": 171,
+          "startTime": "2026-01-05T06:19:37Z",
+          "detour": "668s",
+          "shipmentLabel": "zone5_point_171"
+        },
+        {
+          "shipmentIndex": 167,
+          "startTime": "2026-01-05T06:20:13Z",
+          "detour": "730s",
+          "shipmentLabel": "zone5_point_167"
+        },
+        {
+          "shipmentIndex": 14,
+          "startTime": "2026-01-05T06:20:31Z",
+          "detour": "731s",
+          "shipmentLabel": "zone5_point_14"
+        },
+        {
+          "shipmentIndex": 179,
+          "startTime": "2026-01-05T06:20:31Z",
+          "detour": "731s",
+          "shipmentLabel": "zone5_point_179"
+        },
+        {
+          "shipmentIndex": 12,
+          "startTime": "2026-01-05T06:21:40Z",
+          "detour": "731s",
+          "shipmentLabel": "zone5_point_12"
+        },
+        {
+          "shipmentIndex": 173,
+          "startTime": "2026-01-05T06:25:43Z",
+          "detour": "1151s",
+          "shipmentLabel": "zone5_point_173"
+        },
+        {
+          "shipmentIndex": 172,
+          "startTime": "2026-01-05T06:26:40Z",
+          "detour": "1150s",
+          "shipmentLabel": "zone5_point_172"
+        },
+        {
+          "shipmentIndex": 185,
+          "startTime": "2026-01-05T06:27:27Z",
+          "detour": "1150s",
+          "shipmentLabel": "zone5_point_185"
+        },
+        {
+          "shipmentIndex": 184,
+          "startTime": "2026-01-05T06:27:34Z",
+          "detour": "1151s",
+          "shipmentLabel": "zone5_point_184"
+        },
+        {
+          "shipmentIndex": 180,
+          "startTime": "2026-01-05T06:27:34Z",
+          "detour": "1151s",
+          "shipmentLabel": "zone5_point_180"
+        },
+        {
+          "shipmentIndex": 181,
+          "startTime": "2026-01-05T06:27:38Z",
+          "detour": "1142s",
+          "shipmentLabel": "zone5_point_181"
+        },
+        {
+          "shipmentIndex": 183,
+          "startTime": "2026-01-05T06:27:38Z",
+          "detour": "1142s",
+          "shipmentLabel": "zone5_point_183"
+        },
+        {
+          "shipmentIndex": 182,
+          "startTime": "2026-01-05T06:28:14Z",
+          "detour": "1138s",
+          "shipmentLabel": "zone5_point_182"
+        },
+        {
+          "shipmentIndex": 23,
+          "startTime": "2026-01-05T06:29:52Z",
+          "detour": "1226s",
+          "shipmentLabel": "zone5_point_23"
+        },
+        {
+          "shipmentIndex": 22,
+          "startTime": "2026-01-05T06:30:36Z",
+          "detour": "1535s",
+          "shipmentLabel": "zone5_point_22"
+        },
+        {
+          "shipmentIndex": 21,
+          "startTime": "2026-01-05T06:30:36Z",
+          "detour": "1535s",
+          "shipmentLabel": "zone5_point_21"
+        },
+        {
+          "shipmentIndex": 20,
+          "startTime": "2026-01-05T06:30:36Z",
+          "detour": "1535s",
+          "shipmentLabel": "zone5_point_20"
+        },
+        {
+          "shipmentIndex": 19,
+          "startTime": "2026-01-05T06:30:56Z",
+          "detour": "1574s",
+          "shipmentLabel": "zone5_point_19"
+        },
+        {
+          "shipmentIndex": 18,
+          "startTime": "2026-01-05T06:30:56Z",
+          "detour": "1574s",
+          "shipmentLabel": "zone5_point_18"
+        },
+        {
+          "shipmentIndex": 15,
+          "startTime": "2026-01-05T06:31:24Z",
+          "detour": "1628s",
+          "shipmentLabel": "zone5_point_15"
+        },
+        {
+          "shipmentIndex": 1,
+          "startTime": "2026-01-05T06:31:31Z",
+          "detour": "1638s",
+          "shipmentLabel": "zone5_point_1"
+        },
+        {
+          "startTime": "2026-01-05T06:33:08Z",
+          "detour": "1638s",
+          "shipmentLabel": "zone5_point_0"
+        },
+        {
+          "shipmentIndex": 13,
+          "startTime": "2026-01-05T06:33:17Z",
+          "detour": "1477s",
+          "shipmentLabel": "zone5_point_13"
+        },
+        {
+          "shipmentIndex": 68,
+          "startTime": "2026-01-05T06:33:32Z",
+          "detour": "1475s",
+          "shipmentLabel": "zone5_point_68"
+        },
+        {
+          "shipmentIndex": 42,
+          "startTime": "2026-01-05T06:33:32Z",
+          "detour": "1475s",
+          "shipmentLabel": "zone5_point_42"
+        },
+        {
+          "shipmentIndex": 76,
+          "startTime": "2026-01-05T06:34:54Z",
+          "detour": "1772s",
+          "shipmentLabel": "zone5_point_76"
+        },
+        {
+          "shipmentIndex": 77,
+          "startTime": "2026-01-05T06:35:15Z",
+          "detour": "1805s",
+          "shipmentLabel": "zone5_point_77"
+        },
+        {
+          "shipmentIndex": 75,
+          "startTime": "2026-01-05T06:35:19Z",
+          "detour": "1788s",
+          "shipmentLabel": "zone5_point_75"
+        },
+        {
+          "shipmentIndex": 73,
+          "startTime": "2026-01-05T06:35:23Z",
+          "detour": "1813s",
+          "shipmentLabel": "zone5_point_73"
+        },
+        {
+          "shipmentIndex": 72,
+          "startTime": "2026-01-05T06:35:49Z",
+          "detour": "1853s",
+          "shipmentLabel": "zone5_point_72"
+        },
+        {
+          "shipmentIndex": 78,
+          "startTime": "2026-01-05T06:36:00Z",
+          "detour": "1871s",
+          "shipmentLabel": "zone5_point_78"
+        },
+        {
+          "shipmentIndex": 71,
+          "startTime": "2026-01-05T06:36:40Z",
+          "detour": "1918s",
+          "shipmentLabel": "zone5_point_71"
+        },
+        {
+          "shipmentIndex": 61,
+          "startTime": "2026-01-05T06:36:42Z",
+          "detour": "1921s",
+          "shipmentLabel": "zone5_point_61"
+        },
+        {
+          "shipmentIndex": 70,
+          "startTime": "2026-01-05T06:37:06Z",
+          "detour": "1967s",
+          "shipmentLabel": "zone5_point_70"
+        },
+        {
+          "shipmentIndex": 64,
+          "startTime": "2026-01-05T06:37:06Z",
+          "detour": "1967s",
+          "shipmentLabel": "zone5_point_64"
+        },
+        {
+          "shipmentIndex": 63,
+          "startTime": "2026-01-05T06:37:41Z",
+          "detour": "2018s",
+          "shipmentLabel": "zone5_point_63"
+        },
+        {
+          "shipmentIndex": 113,
+          "startTime": "2026-01-05T06:38:43Z",
+          "detour": "2141s",
+          "shipmentLabel": "zone5_point_113"
+        },
+        {
+          "shipmentIndex": 86,
+          "startTime": "2026-01-05T06:38:43Z",
+          "detour": "2141s",
+          "shipmentLabel": "zone5_point_86"
+        },
+        {
+          "shipmentIndex": 112,
+          "startTime": "2026-01-05T06:39:10Z",
+          "detour": "2195s",
+          "shipmentLabel": "zone5_point_112"
+        },
+        {
+          "shipmentIndex": 87,
+          "startTime": "2026-01-05T06:39:10Z",
+          "detour": "2195s",
+          "shipmentLabel": "zone5_point_87"
+        },
+        {
+          "shipmentIndex": 79,
+          "startTime": "2026-01-05T06:40:05Z",
+          "detour": "2294s",
+          "shipmentLabel": "zone5_point_79"
+        },
+        {
+          "shipmentIndex": 80,
+          "startTime": "2026-01-05T06:40:27Z",
+          "detour": "2294s",
+          "shipmentLabel": "zone5_point_80"
+        },
+        {
+          "shipmentIndex": 84,
+          "startTime": "2026-01-05T06:40:28Z",
+          "detour": "2289s",
+          "shipmentLabel": "zone5_point_84"
+        },
+        {
+          "shipmentIndex": 114,
+          "startTime": "2026-01-05T06:40:39Z",
+          "detour": "2226s",
+          "shipmentLabel": "zone5_point_114"
+        },
+        {
+          "shipmentIndex": 85,
+          "startTime": "2026-01-05T06:40:39Z",
+          "detour": "2226s",
+          "shipmentLabel": "zone5_point_85"
+        },
+        {
+          "shipmentIndex": 83,
+          "startTime": "2026-01-05T06:40:39Z",
+          "detour": "2226s",
+          "shipmentLabel": "zone5_point_83"
+        },
+        {
+          "shipmentIndex": 115,
+          "startTime": "2026-01-05T06:40:55Z",
+          "detour": "2218s",
+          "shipmentLabel": "zone5_point_115"
+        },
+        {
+          "shipmentIndex": 120,
+          "startTime": "2026-01-05T06:40:55Z",
+          "detour": "2218s",
+          "shipmentLabel": "zone5_point_120"
+        },
+        {
+          "shipmentIndex": 121,
+          "startTime": "2026-01-05T06:41:10Z",
+          "detour": "2236s",
+          "shipmentLabel": "zone5_point_121"
+        },
+        {
+          "shipmentIndex": 62,
+          "startTime": "2026-01-05T06:41:36Z",
+          "detour": "2231s",
+          "shipmentLabel": "zone5_point_62"
+        },
+        {
+          "shipmentIndex": 60,
+          "startTime": "2026-01-05T06:41:36Z",
+          "detour": "2231s",
+          "shipmentLabel": "zone5_point_60"
+        },
+        {
+          "shipmentIndex": 59,
+          "startTime": "2026-01-05T06:42:04Z",
+          "detour": "2226s",
+          "shipmentLabel": "zone5_point_59"
+        },
+        {
+          "shipmentIndex": 57,
+          "startTime": "2026-01-05T06:42:04Z",
+          "detour": "2226s",
+          "shipmentLabel": "zone5_point_57"
+        },
+        {
+          "shipmentIndex": 58,
+          "startTime": "2026-01-05T06:42:31Z",
+          "detour": "2215s",
+          "shipmentLabel": "zone5_point_58"
+        },
+        {
+          "shipmentIndex": 66,
+          "startTime": "2026-01-05T06:44:07Z",
+          "detour": "2218s",
+          "shipmentLabel": "zone5_point_66"
+        },
+        {
+          "shipmentIndex": 65,
+          "startTime": "2026-01-05T06:44:07Z",
+          "detour": "2218s",
+          "shipmentLabel": "zone5_point_65"
+        },
+        {
+          "shipmentIndex": 52,
+          "startTime": "2026-01-05T06:44:07Z",
+          "detour": "2218s",
+          "shipmentLabel": "zone5_point_52"
+        },
+        {
+          "shipmentIndex": 74,
+          "startTime": "2026-01-05T06:44:17Z",
+          "detour": "2291s",
+          "shipmentLabel": "zone5_point_74"
+        },
+        {
+          "shipmentIndex": 53,
+          "startTime": "2026-01-05T06:45:10Z",
+          "detour": "2551s",
+          "shipmentLabel": "zone5_point_53"
+        },
+        {
+          "shipmentIndex": 56,
+          "startTime": "2026-01-05T06:45:44Z",
+          "detour": "2603s",
+          "shipmentLabel": "zone5_point_56"
+        },
+        {
+          "shipmentIndex": 54,
+          "startTime": "2026-01-05T06:45:44Z",
+          "detour": "2603s",
+          "shipmentLabel": "zone5_point_54"
+        },
+        {
+          "shipmentIndex": 55,
+          "startTime": "2026-01-05T06:45:58Z",
+          "detour": "2611s",
+          "shipmentLabel": "zone5_point_55"
+        },
+        {
+          "shipmentIndex": 50,
+          "startTime": "2026-01-05T06:46:00Z",
+          "detour": "2617s",
+          "shipmentLabel": "zone5_point_50"
+        },
+        {
+          "shipmentIndex": 48,
+          "startTime": "2026-01-05T06:46:00Z",
+          "detour": "2617s",
+          "shipmentLabel": "zone5_point_48"
+        },
+        {
+          "shipmentIndex": 49,
+          "startTime": "2026-01-05T06:46:11Z",
+          "detour": "2637s",
+          "shipmentLabel": "zone5_point_49"
+        },
+        {
+          "shipmentIndex": 99,
+          "startTime": "2026-01-05T06:46:36Z",
+          "detour": "2610s",
+          "shipmentLabel": "zone5_point_99"
+        },
+        {
+          "shipmentIndex": 125,
+          "startTime": "2026-01-05T06:47:31Z",
+          "detour": "2682s",
+          "shipmentLabel": "zone5_point_125"
+        },
+        {
+          "shipmentIndex": 100,
+          "startTime": "2026-01-05T06:47:31Z",
+          "detour": "2682s",
+          "shipmentLabel": "zone5_point_100"
+        },
+        {
+          "shipmentIndex": 94,
+          "startTime": "2026-01-05T06:48:34Z",
+          "detour": "2692s",
+          "shipmentLabel": "zone5_point_94"
+        },
+        {
+          "shipmentIndex": 93,
+          "startTime": "2026-01-05T06:48:53Z",
+          "detour": "2723s",
+          "shipmentLabel": "zone5_point_93"
+        },
+        {
+          "shipmentIndex": 95,
+          "startTime": "2026-01-05T06:48:53Z",
+          "detour": "2723s",
+          "shipmentLabel": "zone5_point_95"
+        },
+        {
+          "shipmentIndex": 9,
+          "startTime": "2026-01-05T06:49:12Z",
+          "detour": "2759s",
+          "shipmentLabel": "zone5_point_9"
+        },
+        {
+          "shipmentIndex": 92,
+          "startTime": "2026-01-05T06:49:12Z",
+          "detour": "2759s",
+          "shipmentLabel": "zone5_point_92"
+        },
+        {
+          "shipmentIndex": 2,
+          "startTime": "2026-01-05T06:49:29Z",
+          "detour": "2756s",
+          "shipmentLabel": "zone5_point_2"
+        },
+        {
+          "shipmentIndex": 10,
+          "startTime": "2026-01-05T06:49:29Z",
+          "detour": "2756s",
+          "shipmentLabel": "zone5_point_10"
+        },
+        {
+          "shipmentIndex": 11,
+          "startTime": "2026-01-05T06:49:42Z",
+          "detour": "2755s",
+          "shipmentLabel": "zone5_point_11"
+        },
+        {
+          "shipmentIndex": 107,
+          "startTime": "2026-01-05T06:49:53Z",
+          "detour": "2777s",
+          "shipmentLabel": "zone5_point_107"
+        },
+        {
+          "shipmentIndex": 166,
+          "startTime": "2026-01-05T06:50:02Z",
+          "detour": "2825s",
+          "shipmentLabel": "zone5_point_166"
+        },
+        {
+          "shipmentIndex": 17,
+          "startTime": "2026-01-05T06:50:04Z",
+          "detour": "2826s",
+          "shipmentLabel": "zone5_point_17"
+        },
+        {
+          "shipmentIndex": 16,
+          "startTime": "2026-01-05T06:50:07Z",
+          "detour": "2825s",
+          "shipmentLabel": "zone5_point_16"
+        },
+        {
+          "shipmentIndex": 32,
+          "startTime": "2026-01-05T06:50:10Z",
+          "detour": "2831s",
+          "shipmentLabel": "zone5_point_32"
+        },
+        {
+          "shipmentIndex": 30,
+          "startTime": "2026-01-05T06:50:10Z",
+          "detour": "2831s",
+          "shipmentLabel": "zone5_point_30"
+        },
+        {
+          "shipmentIndex": 31,
+          "startTime": "2026-01-05T06:50:28Z",
+          "detour": "2825s",
+          "shipmentLabel": "zone5_point_31"
+        },
+        {
+          "shipmentIndex": 144,
+          "startTime": "2026-01-05T06:51:59Z",
+          "detour": "2947s",
+          "shipmentLabel": "zone5_point_144"
+        },
+        {
+          "shipmentIndex": 34,
+          "startTime": "2026-01-05T06:52:00Z",
+          "detour": "2946s",
+          "shipmentLabel": "zone5_point_34"
+        },
+        {
+          "shipmentIndex": 33,
+          "startTime": "2026-01-05T06:52:51Z",
+          "detour": "3007s",
+          "shipmentLabel": "zone5_point_33"
+        },
+        {
+          "shipmentIndex": 165,
+          "startTime": "2026-01-05T06:52:53Z",
+          "detour": "2997s",
+          "shipmentLabel": "zone5_point_165"
+        },
+        {
+          "shipmentIndex": 164,
+          "startTime": "2026-01-05T06:52:56Z",
+          "detour": "2997s",
+          "shipmentLabel": "zone5_point_164"
+        },
+        {
+          "shipmentIndex": 163,
+          "startTime": "2026-01-05T06:53:08Z",
+          "detour": "2997s",
+          "shipmentLabel": "zone5_point_163"
+        },
+        {
+          "shipmentIndex": 108,
+          "startTime": "2026-01-05T06:53:08Z",
+          "detour": "2997s",
+          "shipmentLabel": "zone5_point_108"
+        },
+        {
+          "shipmentIndex": 106,
+          "startTime": "2026-01-05T06:53:08Z",
+          "detour": "2997s",
+          "shipmentLabel": "zone5_point_106"
+        },
+        {
+          "shipmentIndex": 91,
+          "startTime": "2026-01-05T06:53:15Z",
+          "detour": "3020s",
+          "shipmentLabel": "zone5_point_91"
+        },
+        {
+          "shipmentIndex": 162,
+          "startTime": "2026-01-05T06:53:15Z",
+          "detour": "3020s",
+          "shipmentLabel": "zone5_point_162"
+        },
+        {
+          "shipmentIndex": 109,
+          "startTime": "2026-01-05T06:53:19Z",
+          "detour": "3017s",
+          "shipmentLabel": "zone5_point_109"
+        },
+        {
+          "shipmentIndex": 90,
+          "startTime": "2026-01-05T06:53:19Z",
+          "detour": "3017s",
+          "shipmentLabel": "zone5_point_90"
+        },
+        {
+          "shipmentIndex": 105,
+          "startTime": "2026-01-05T06:53:19Z",
+          "detour": "3017s",
+          "shipmentLabel": "zone5_point_105"
+        },
+        {
+          "shipmentIndex": 101,
+          "startTime": "2026-01-05T06:53:37Z",
+          "detour": "3029s",
+          "shipmentLabel": "zone5_point_101"
+        },
+        {
+          "shipmentIndex": 102,
+          "startTime": "2026-01-05T06:53:44Z",
+          "detour": "3029s",
+          "shipmentLabel": "zone5_point_102"
+        },
+        {
+          "shipmentIndex": 131,
+          "startTime": "2026-01-05T06:54:07Z",
+          "detour": "3075s",
+          "shipmentLabel": "zone5_point_131"
+        },
+        {
+          "shipmentIndex": 103,
+          "startTime": "2026-01-05T06:54:17Z",
+          "detour": "3080s",
+          "shipmentLabel": "zone5_point_103"
+        },
+        {
+          "shipmentIndex": 148,
+          "startTime": "2026-01-05T06:54:17Z",
+          "detour": "3080s",
+          "shipmentLabel": "zone5_point_148"
+        },
+        {
+          "shipmentIndex": 150,
+          "startTime": "2026-01-05T06:54:17Z",
+          "detour": "3080s",
+          "shipmentLabel": "zone5_point_150"
+        },
+        {
+          "shipmentIndex": 104,
+          "startTime": "2026-01-05T06:54:22Z",
+          "detour": "3108s",
+          "shipmentLabel": "zone5_point_104"
+        },
+        {
+          "shipmentIndex": 147,
+          "startTime": "2026-01-05T06:54:22Z",
+          "detour": "3108s",
+          "shipmentLabel": "zone5_point_147"
+        },
+        {
+          "shipmentIndex": 159,
+          "startTime": "2026-01-05T06:54:40Z",
+          "detour": "3144s",
+          "shipmentLabel": "zone5_point_159"
+        },
+        {
+          "shipmentIndex": 149,
+          "startTime": "2026-01-05T06:55:02Z",
+          "detour": "3146s",
+          "shipmentLabel": "zone5_point_149"
+        },
+        {
+          "shipmentIndex": 152,
+          "startTime": "2026-01-05T06:55:45Z",
+          "detour": "3206s",
+          "shipmentLabel": "zone5_point_152"
+        },
+        {
+          "shipmentIndex": 158,
+          "startTime": "2026-01-05T06:56:24Z",
+          "detour": "3243s",
+          "shipmentLabel": "zone5_point_158"
+        },
+        {
+          "shipmentIndex": 157,
+          "startTime": "2026-01-05T06:56:24Z",
+          "detour": "3243s",
+          "shipmentLabel": "zone5_point_157"
+        },
+        {
+          "shipmentIndex": 155,
+          "startTime": "2026-01-05T06:56:27Z",
+          "detour": "3249s",
+          "shipmentLabel": "zone5_point_155"
+        },
+        {
+          "shipmentIndex": 126,
+          "startTime": "2026-01-05T06:57:47Z",
+          "detour": "3403s",
+          "shipmentLabel": "zone5_point_126"
+        },
+        {
+          "shipmentIndex": 141,
+          "startTime": "2026-01-05T06:57:52Z",
+          "detour": "3420s",
+          "shipmentLabel": "zone5_point_141"
+        },
+        {
+          "shipmentIndex": 37,
+          "startTime": "2026-01-05T06:57:58Z",
+          "detour": "3439s",
+          "shipmentLabel": "zone5_point_37"
+        },
+        {
+          "shipmentIndex": 36,
+          "startTime": "2026-01-05T06:58:52Z",
+          "detour": "3439s",
+          "shipmentLabel": "zone5_point_36"
+        },
+        {
+          "shipmentIndex": 40,
+          "startTime": "2026-01-05T06:58:52Z",
+          "detour": "3439s",
+          "shipmentLabel": "zone5_point_40"
+        },
+        {
+          "shipmentIndex": 89,
+          "startTime": "2026-01-05T06:58:52Z",
+          "detour": "3439s",
+          "shipmentLabel": "zone5_point_89"
+        },
+        {
+          "shipmentIndex": 110,
+          "startTime": "2026-01-05T06:58:52Z",
+          "detour": "3439s",
+          "shipmentLabel": "zone5_point_110"
+        },
+        {
+          "shipmentIndex": 146,
+          "startTime": "2026-01-05T06:58:57Z",
+          "detour": "3438s",
+          "shipmentLabel": "zone5_point_146"
+        },
+        {
+          "shipmentIndex": 160,
+          "startTime": "2026-01-05T06:58:57Z",
+          "detour": "3438s",
+          "shipmentLabel": "zone5_point_160"
+        },
+        {
+          "shipmentIndex": 161,
+          "startTime": "2026-01-05T06:59:11Z",
+          "detour": "3436s",
+          "shipmentLabel": "zone5_point_161"
+        },
+        {
+          "shipmentIndex": 142,
+          "startTime": "2026-01-05T06:59:22Z",
+          "detour": "3462s",
+          "shipmentLabel": "zone5_point_142"
+        },
+        {
+          "shipmentIndex": 145,
+          "startTime": "2026-01-05T06:59:22Z",
+          "detour": "3462s",
+          "shipmentLabel": "zone5_point_145"
+        },
+        {
+          "shipmentIndex": 35,
+          "startTime": "2026-01-05T06:59:22Z",
+          "detour": "3462s",
+          "shipmentLabel": "zone5_point_35"
+        },
+        {
+          "shipmentIndex": 25,
+          "startTime": "2026-01-05T06:59:37Z",
+          "detour": "3492s",
+          "shipmentLabel": "zone5_point_25"
+        },
+        {
+          "shipmentIndex": 26,
+          "startTime": "2026-01-05T06:59:39Z",
+          "detour": "3492s",
+          "shipmentLabel": "zone5_point_26"
+        },
+        {
+          "shipmentIndex": 143,
+          "startTime": "2026-01-05T06:59:43Z",
+          "detour": "3483s",
+          "shipmentLabel": "zone5_point_143"
+        },
+        {
+          "shipmentIndex": 29,
+          "startTime": "2026-01-05T07:00:26Z",
+          "detour": "3492s",
+          "shipmentLabel": "zone5_point_29"
+        },
+        {
+          "shipmentIndex": 28,
+          "startTime": "2026-01-05T07:00:34Z",
+          "detour": "3489s",
+          "shipmentLabel": "zone5_point_28"
+        },
+        {
+          "shipmentIndex": 27,
+          "startTime": "2026-01-05T07:00:41Z",
+          "detour": "3507s",
+          "shipmentLabel": "zone5_point_27"
+        },
+        {
+          "shipmentIndex": 41,
+          "startTime": "2026-01-05T07:01:38Z",
+          "detour": "3588s",
+          "shipmentLabel": "zone5_point_41"
+        }
+      ],
+      "transitions": [
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:00:00Z"
+        },
+        {
+          "travelDuration": "14s",
+          "travelDistanceMeters": 40,
+          "waitDuration": "0s",
+          "totalDuration": "14s",
+          "startTime": "2026-01-05T06:00:00Z"
+        },
+        {
+          "travelDuration": "22s",
+          "travelDistanceMeters": 43,
+          "waitDuration": "0s",
+          "totalDuration": "22s",
+          "startTime": "2026-01-05T06:00:14Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:00:36Z"
+        },
+        {
+          "travelDuration": "27s",
+          "travelDistanceMeters": 83,
+          "waitDuration": "0s",
+          "totalDuration": "27s",
+          "startTime": "2026-01-05T06:00:36Z"
+        },
+        {
+          "travelDuration": "16s",
+          "travelDistanceMeters": 54,
+          "waitDuration": "0s",
+          "totalDuration": "16s",
+          "startTime": "2026-01-05T06:01:03Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:01:19Z"
+        },
+        {
+          "travelDuration": "5s",
+          "travelDistanceMeters": 21,
+          "waitDuration": "0s",
+          "totalDuration": "5s",
+          "startTime": "2026-01-05T06:01:19Z"
+        },
+        {
+          "travelDuration": "17s",
+          "travelDistanceMeters": 56,
+          "waitDuration": "0s",
+          "totalDuration": "17s",
+          "startTime": "2026-01-05T06:01:24Z"
+        },
+        {
+          "travelDuration": "32s",
+          "travelDistanceMeters": 96,
+          "waitDuration": "0s",
+          "totalDuration": "32s",
+          "startTime": "2026-01-05T06:01:41Z"
+        },
+        {
+          "travelDuration": "20s",
+          "travelDistanceMeters": 48,
+          "waitDuration": "0s",
+          "totalDuration": "20s",
+          "startTime": "2026-01-05T06:02:13Z"
+        },
+        {
+          "travelDuration": "9s",
+          "travelDistanceMeters": 32,
+          "waitDuration": "0s",
+          "totalDuration": "9s",
+          "startTime": "2026-01-05T06:02:33Z"
+        },
+        {
+          "travelDuration": "26s",
+          "travelDistanceMeters": 51,
+          "waitDuration": "0s",
+          "totalDuration": "26s",
+          "startTime": "2026-01-05T06:02:42Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:03:08Z"
+        },
+        {
+          "travelDuration": "19s",
+          "travelDistanceMeters": 63,
+          "waitDuration": "0s",
+          "totalDuration": "19s",
+          "startTime": "2026-01-05T06:03:08Z"
+        },
+        {
+          "travelDuration": "19s",
+          "travelDistanceMeters": 58,
+          "waitDuration": "0s",
+          "totalDuration": "19s",
+          "startTime": "2026-01-05T06:03:27Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:03:46Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:03:46Z"
+        },
+        {
+          "travelDuration": "44s",
+          "travelDistanceMeters": 69,
+          "waitDuration": "0s",
+          "totalDuration": "44s",
+          "startTime": "2026-01-05T06:03:46Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:04:30Z"
+        },
+        {
+          "travelDuration": "74s",
+          "travelDistanceMeters": 165,
+          "waitDuration": "0s",
+          "totalDuration": "74s",
+          "startTime": "2026-01-05T06:04:30Z"
+        },
+        {
+          "travelDuration": "21s",
+          "travelDistanceMeters": 74,
+          "waitDuration": "0s",
+          "totalDuration": "21s",
+          "startTime": "2026-01-05T06:05:44Z"
+        },
+        {
+          "travelDuration": "21s",
+          "travelDistanceMeters": 82,
+          "waitDuration": "0s",
+          "totalDuration": "21s",
+          "startTime": "2026-01-05T06:06:05Z"
+        },
+        {
+          "travelDuration": "14s",
+          "travelDistanceMeters": 52,
+          "waitDuration": "0s",
+          "totalDuration": "14s",
+          "startTime": "2026-01-05T06:06:26Z"
+        },
+        {
+          "travelDuration": "13s",
+          "travelDistanceMeters": 47,
+          "waitDuration": "0s",
+          "totalDuration": "13s",
+          "startTime": "2026-01-05T06:06:40Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:06:53Z"
+        },
+        {
+          "travelDuration": "11s",
+          "travelDistanceMeters": 38,
+          "waitDuration": "0s",
+          "totalDuration": "11s",
+          "startTime": "2026-01-05T06:06:53Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:07:04Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:07:04Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:07:04Z"
+        },
+        {
+          "travelDuration": "23s",
+          "travelDistanceMeters": 65,
+          "waitDuration": "0s",
+          "totalDuration": "23s",
+          "startTime": "2026-01-05T06:07:04Z"
+        },
+        {
+          "travelDuration": "25s",
+          "travelDistanceMeters": 70,
+          "waitDuration": "0s",
+          "totalDuration": "25s",
+          "startTime": "2026-01-05T06:07:27Z"
+        },
+        {
+          "travelDuration": "20s",
+          "travelDistanceMeters": 72,
+          "waitDuration": "0s",
+          "totalDuration": "20s",
+          "startTime": "2026-01-05T06:07:52Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:08:12Z"
+        },
+        {
+          "travelDuration": "36s",
+          "travelDistanceMeters": 118,
+          "waitDuration": "0s",
+          "totalDuration": "36s",
+          "startTime": "2026-01-05T06:08:12Z"
+        },
+        {
+          "travelDuration": "10s",
+          "travelDistanceMeters": 40,
+          "waitDuration": "0s",
+          "totalDuration": "10s",
+          "startTime": "2026-01-05T06:08:48Z"
+        },
+        {
+          "travelDuration": "15s",
+          "travelDistanceMeters": 51,
+          "waitDuration": "0s",
+          "totalDuration": "15s",
+          "startTime": "2026-01-05T06:08:58Z"
+        },
+        {
+          "travelDuration": "31s",
+          "travelDistanceMeters": 99,
+          "waitDuration": "0s",
+          "totalDuration": "31s",
+          "startTime": "2026-01-05T06:09:13Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:09:44Z"
+        },
+        {
+          "travelDuration": "9s",
+          "travelDistanceMeters": 34,
+          "waitDuration": "0s",
+          "totalDuration": "9s",
+          "startTime": "2026-01-05T06:09:44Z"
+        },
+        {
+          "travelDuration": "2s",
+          "travelDistanceMeters": 6,
+          "waitDuration": "0s",
+          "totalDuration": "2s",
+          "startTime": "2026-01-05T06:09:53Z"
+        },
+        {
+          "travelDuration": "3s",
+          "travelDistanceMeters": 16,
+          "waitDuration": "0s",
+          "totalDuration": "3s",
+          "startTime": "2026-01-05T06:09:55Z"
+        },
+        {
+          "travelDuration": "20s",
+          "travelDistanceMeters": 47,
+          "waitDuration": "0s",
+          "totalDuration": "20s",
+          "startTime": "2026-01-05T06:09:58Z"
+        },
+        {
+          "travelDuration": "43s",
+          "travelDistanceMeters": 139,
+          "waitDuration": "0s",
+          "totalDuration": "43s",
+          "startTime": "2026-01-05T06:10:18Z"
+        },
+        {
+          "travelDuration": "17s",
+          "travelDistanceMeters": 57,
+          "waitDuration": "0s",
+          "totalDuration": "17s",
+          "startTime": "2026-01-05T06:11:01Z"
+        },
+        {
+          "travelDuration": "80s",
+          "travelDistanceMeters": 245,
+          "waitDuration": "0s",
+          "totalDuration": "80s",
+          "startTime": "2026-01-05T06:11:18Z"
+        },
+        {
+          "travelDuration": "30s",
+          "travelDistanceMeters": 100,
+          "waitDuration": "0s",
+          "totalDuration": "30s",
+          "startTime": "2026-01-05T06:12:38Z"
+        },
+        {
+          "travelDuration": "43s",
+          "travelDistanceMeters": 160,
+          "waitDuration": "0s",
+          "totalDuration": "43s",
+          "startTime": "2026-01-05T06:13:08Z"
+        },
+        {
+          "travelDuration": "73s",
+          "travelDistanceMeters": 320,
+          "waitDuration": "0s",
+          "totalDuration": "73s",
+          "startTime": "2026-01-05T06:13:51Z"
+        },
+        {
+          "travelDuration": "19s",
+          "travelDistanceMeters": 70,
+          "waitDuration": "0s",
+          "totalDuration": "19s",
+          "startTime": "2026-01-05T06:15:04Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:15:23Z"
+        },
+        {
+          "travelDuration": "53s",
+          "travelDistanceMeters": 64,
+          "waitDuration": "0s",
+          "totalDuration": "53s",
+          "startTime": "2026-01-05T06:15:23Z"
+        },
+        {
+          "travelDuration": "71s",
+          "travelDistanceMeters": 142,
+          "waitDuration": "0s",
+          "totalDuration": "71s",
+          "startTime": "2026-01-05T06:16:16Z"
+        },
+        {
+          "travelDuration": "90s",
+          "travelDistanceMeters": 279,
+          "waitDuration": "0s",
+          "totalDuration": "90s",
+          "startTime": "2026-01-05T06:17:27Z"
+        },
+        {
+          "travelDuration": "15s",
+          "travelDistanceMeters": 52,
+          "waitDuration": "0s",
+          "totalDuration": "15s",
+          "startTime": "2026-01-05T06:18:57Z"
+        },
+        {
+          "travelDuration": "15s",
+          "travelDistanceMeters": 45,
+          "waitDuration": "0s",
+          "totalDuration": "15s",
+          "startTime": "2026-01-05T06:19:12Z"
+        },
+        {
+          "travelDuration": "10s",
+          "travelDistanceMeters": 30,
+          "waitDuration": "0s",
+          "totalDuration": "10s",
+          "startTime": "2026-01-05T06:19:27Z"
+        },
+        {
+          "travelDuration": "36s",
+          "travelDistanceMeters": 106,
+          "waitDuration": "0s",
+          "totalDuration": "36s",
+          "startTime": "2026-01-05T06:19:37Z"
+        },
+        {
+          "travelDuration": "18s",
+          "travelDistanceMeters": 48,
+          "waitDuration": "0s",
+          "totalDuration": "18s",
+          "startTime": "2026-01-05T06:20:13Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:20:31Z"
+        },
+        {
+          "travelDuration": "69s",
+          "travelDistanceMeters": 251,
+          "waitDuration": "0s",
+          "totalDuration": "69s",
+          "startTime": "2026-01-05T06:20:31Z"
+        },
+        {
+          "travelDuration": "243s",
+          "travelDistanceMeters": 1037,
+          "waitDuration": "0s",
+          "totalDuration": "243s",
+          "startTime": "2026-01-05T06:21:40Z"
+        },
+        {
+          "travelDuration": "57s",
+          "travelDistanceMeters": 233,
+          "waitDuration": "0s",
+          "totalDuration": "57s",
+          "startTime": "2026-01-05T06:25:43Z"
+        },
+        {
+          "travelDuration": "47s",
+          "travelDistanceMeters": 56,
+          "waitDuration": "0s",
+          "totalDuration": "47s",
+          "startTime": "2026-01-05T06:26:40Z"
+        },
+        {
+          "travelDuration": "7s",
+          "travelDistanceMeters": 31,
+          "waitDuration": "0s",
+          "totalDuration": "7s",
+          "startTime": "2026-01-05T06:27:27Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:27:34Z"
+        },
+        {
+          "travelDuration": "4s",
+          "travelDistanceMeters": 14,
+          "waitDuration": "0s",
+          "totalDuration": "4s",
+          "startTime": "2026-01-05T06:27:34Z"
+        },
+        {
+          "travelDuration": "0s",
+          "travelDistanceMeters": 1,
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:27:38Z"
+        },
+        {
+          "travelDuration": "36s",
+          "travelDistanceMeters": 153,
+          "waitDuration": "0s",
+          "totalDuration": "36s",
+          "startTime": "2026-01-05T06:27:38Z"
+        },
+        {
+          "travelDuration": "98s",
+          "travelDistanceMeters": 301,
+          "waitDuration": "0s",
+          "totalDuration": "98s",
+          "startTime": "2026-01-05T06:28:14Z"
+        },
+        {
+          "travelDuration": "44s",
+          "travelDistanceMeters": 150,
+          "waitDuration": "0s",
+          "totalDuration": "44s",
+          "startTime": "2026-01-05T06:29:52Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:30:36Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:30:36Z"
+        },
+        {
+          "travelDuration": "20s",
+          "travelDistanceMeters": 64,
+          "waitDuration": "0s",
+          "totalDuration": "20s",
+          "startTime": "2026-01-05T06:30:36Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:30:56Z"
+        },
+        {
+          "travelDuration": "28s",
+          "travelDistanceMeters": 89,
+          "waitDuration": "0s",
+          "totalDuration": "28s",
+          "startTime": "2026-01-05T06:30:56Z"
+        },
+        {
+          "travelDuration": "7s",
+          "travelDistanceMeters": 33,
+          "waitDuration": "0s",
+          "totalDuration": "7s",
+          "startTime": "2026-01-05T06:31:24Z"
+        },
+        {
+          "travelDuration": "97s",
+          "travelDistanceMeters": 277,
+          "waitDuration": "0s",
+          "totalDuration": "97s",
+          "startTime": "2026-01-05T06:31:31Z"
+        },
+        {
+          "travelDuration": "9s",
+          "travelDistanceMeters": 31,
+          "waitDuration": "0s",
+          "totalDuration": "9s",
+          "startTime": "2026-01-05T06:33:08Z"
+        },
+        {
+          "travelDuration": "15s",
+          "travelDistanceMeters": 42,
+          "waitDuration": "0s",
+          "totalDuration": "15s",
+          "startTime": "2026-01-05T06:33:17Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:33:32Z"
+        },
+        {
+          "travelDuration": "82s",
+          "travelDistanceMeters": 237,
+          "waitDuration": "0s",
+          "totalDuration": "82s",
+          "startTime": "2026-01-05T06:33:32Z"
+        },
+        {
+          "travelDuration": "21s",
+          "travelDistanceMeters": 76,
+          "waitDuration": "0s",
+          "totalDuration": "21s",
+          "startTime": "2026-01-05T06:34:54Z"
+        },
+        {
+          "travelDuration": "4s",
+          "travelDistanceMeters": 17,
+          "waitDuration": "0s",
+          "totalDuration": "4s",
+          "startTime": "2026-01-05T06:35:15Z"
+        },
+        {
+          "travelDuration": "4s",
+          "travelDistanceMeters": 17,
+          "waitDuration": "0s",
+          "totalDuration": "4s",
+          "startTime": "2026-01-05T06:35:19Z"
+        },
+        {
+          "travelDuration": "26s",
+          "travelDistanceMeters": 82,
+          "waitDuration": "0s",
+          "totalDuration": "26s",
+          "startTime": "2026-01-05T06:35:23Z"
+        },
+        {
+          "travelDuration": "11s",
+          "travelDistanceMeters": 38,
+          "waitDuration": "0s",
+          "totalDuration": "11s",
+          "startTime": "2026-01-05T06:35:49Z"
+        },
+        {
+          "travelDuration": "40s",
+          "travelDistanceMeters": 141,
+          "waitDuration": "0s",
+          "totalDuration": "40s",
+          "startTime": "2026-01-05T06:36:00Z"
+        },
+        {
+          "travelDuration": "2s",
+          "travelDistanceMeters": 6,
+          "waitDuration": "0s",
+          "totalDuration": "2s",
+          "startTime": "2026-01-05T06:36:40Z"
+        },
+        {
+          "travelDuration": "24s",
+          "travelDistanceMeters": 59,
+          "waitDuration": "0s",
+          "totalDuration": "24s",
+          "startTime": "2026-01-05T06:36:42Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:37:06Z"
+        },
+        {
+          "travelDuration": "35s",
+          "travelDistanceMeters": 94,
+          "waitDuration": "0s",
+          "totalDuration": "35s",
+          "startTime": "2026-01-05T06:37:06Z"
+        },
+        {
+          "travelDuration": "62s",
+          "travelDistanceMeters": 196,
+          "waitDuration": "0s",
+          "totalDuration": "62s",
+          "startTime": "2026-01-05T06:37:41Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:38:43Z"
+        },
+        {
+          "travelDuration": "27s",
+          "travelDistanceMeters": 106,
+          "waitDuration": "0s",
+          "totalDuration": "27s",
+          "startTime": "2026-01-05T06:38:43Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:39:10Z"
+        },
+        {
+          "travelDuration": "55s",
+          "travelDistanceMeters": 169,
+          "waitDuration": "0s",
+          "totalDuration": "55s",
+          "startTime": "2026-01-05T06:39:10Z"
+        },
+        {
+          "travelDuration": "22s",
+          "travelDistanceMeters": 67,
+          "waitDuration": "0s",
+          "totalDuration": "22s",
+          "startTime": "2026-01-05T06:40:05Z"
+        },
+        {
+          "travelDuration": "1s",
+          "travelDistanceMeters": 5,
+          "waitDuration": "0s",
+          "totalDuration": "1s",
+          "startTime": "2026-01-05T06:40:27Z"
+        },
+        {
+          "travelDuration": "11s",
+          "travelDistanceMeters": 43,
+          "waitDuration": "0s",
+          "totalDuration": "11s",
+          "startTime": "2026-01-05T06:40:28Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:40:39Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:40:39Z"
+        },
+        {
+          "travelDuration": "16s",
+          "travelDistanceMeters": 61,
+          "waitDuration": "0s",
+          "totalDuration": "16s",
+          "startTime": "2026-01-05T06:40:39Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:40:55Z"
+        },
+        {
+          "travelDuration": "15s",
+          "travelDistanceMeters": 44,
+          "waitDuration": "0s",
+          "totalDuration": "15s",
+          "startTime": "2026-01-05T06:40:55Z"
+        },
+        {
+          "travelDuration": "26s",
+          "travelDistanceMeters": 86,
+          "waitDuration": "0s",
+          "totalDuration": "26s",
+          "startTime": "2026-01-05T06:41:10Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:41:36Z"
+        },
+        {
+          "travelDuration": "28s",
+          "travelDistanceMeters": 78,
+          "waitDuration": "0s",
+          "totalDuration": "28s",
+          "startTime": "2026-01-05T06:41:36Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:42:04Z"
+        },
+        {
+          "travelDuration": "27s",
+          "travelDistanceMeters": 81,
+          "waitDuration": "0s",
+          "totalDuration": "27s",
+          "startTime": "2026-01-05T06:42:04Z"
+        },
+        {
+          "travelDuration": "96s",
+          "travelDistanceMeters": 197,
+          "waitDuration": "0s",
+          "totalDuration": "96s",
+          "startTime": "2026-01-05T06:42:31Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:44:07Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:44:07Z"
+        },
+        {
+          "travelDuration": "10s",
+          "travelDistanceMeters": 32,
+          "waitDuration": "0s",
+          "totalDuration": "10s",
+          "startTime": "2026-01-05T06:44:07Z"
+        },
+        {
+          "travelDuration": "53s",
+          "travelDistanceMeters": 129,
+          "waitDuration": "0s",
+          "totalDuration": "53s",
+          "startTime": "2026-01-05T06:44:17Z"
+        },
+        {
+          "travelDuration": "34s",
+          "travelDistanceMeters": 52,
+          "waitDuration": "0s",
+          "totalDuration": "34s",
+          "startTime": "2026-01-05T06:45:10Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:45:44Z"
+        },
+        {
+          "travelDuration": "14s",
+          "travelDistanceMeters": 68,
+          "waitDuration": "0s",
+          "totalDuration": "14s",
+          "startTime": "2026-01-05T06:45:44Z"
+        },
+        {
+          "travelDuration": "2s",
+          "travelDistanceMeters": 7,
+          "waitDuration": "0s",
+          "totalDuration": "2s",
+          "startTime": "2026-01-05T06:45:58Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:46:00Z"
+        },
+        {
+          "travelDuration": "11s",
+          "travelDistanceMeters": 41,
+          "waitDuration": "0s",
+          "totalDuration": "11s",
+          "startTime": "2026-01-05T06:46:00Z"
+        },
+        {
+          "travelDuration": "25s",
+          "travelDistanceMeters": 62,
+          "waitDuration": "0s",
+          "totalDuration": "25s",
+          "startTime": "2026-01-05T06:46:11Z"
+        },
+        {
+          "travelDuration": "55s",
+          "travelDistanceMeters": 101,
+          "waitDuration": "0s",
+          "totalDuration": "55s",
+          "startTime": "2026-01-05T06:46:36Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:47:31Z"
+        },
+        {
+          "travelDuration": "63s",
+          "travelDistanceMeters": 169,
+          "waitDuration": "0s",
+          "totalDuration": "63s",
+          "startTime": "2026-01-05T06:47:31Z"
+        },
+        {
+          "travelDuration": "19s",
+          "travelDistanceMeters": 75,
+          "waitDuration": "0s",
+          "totalDuration": "19s",
+          "startTime": "2026-01-05T06:48:34Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:48:53Z"
+        },
+        {
+          "travelDuration": "19s",
+          "travelDistanceMeters": 75,
+          "waitDuration": "0s",
+          "totalDuration": "19s",
+          "startTime": "2026-01-05T06:48:53Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:49:12Z"
+        },
+        {
+          "travelDuration": "17s",
+          "travelDistanceMeters": 51,
+          "waitDuration": "0s",
+          "totalDuration": "17s",
+          "startTime": "2026-01-05T06:49:12Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:49:29Z"
+        },
+        {
+          "travelDuration": "13s",
+          "travelDistanceMeters": 16,
+          "waitDuration": "0s",
+          "totalDuration": "13s",
+          "startTime": "2026-01-05T06:49:29Z"
+        },
+        {
+          "travelDuration": "11s",
+          "travelDistanceMeters": 37,
+          "waitDuration": "0s",
+          "totalDuration": "11s",
+          "startTime": "2026-01-05T06:49:42Z"
+        },
+        {
+          "travelDuration": "9s",
+          "travelDistanceMeters": 19,
+          "waitDuration": "0s",
+          "totalDuration": "9s",
+          "startTime": "2026-01-05T06:49:53Z"
+        },
+        {
+          "travelDuration": "2s",
+          "travelDistanceMeters": 6,
+          "waitDuration": "0s",
+          "totalDuration": "2s",
+          "startTime": "2026-01-05T06:50:02Z"
+        },
+        {
+          "travelDuration": "3s",
+          "travelDistanceMeters": 11,
+          "waitDuration": "0s",
+          "totalDuration": "3s",
+          "startTime": "2026-01-05T06:50:04Z"
+        },
+        {
+          "travelDuration": "3s",
+          "travelDistanceMeters": 10,
+          "waitDuration": "0s",
+          "totalDuration": "3s",
+          "startTime": "2026-01-05T06:50:07Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:50:10Z"
+        },
+        {
+          "travelDuration": "18s",
+          "travelDistanceMeters": 40,
+          "waitDuration": "0s",
+          "totalDuration": "18s",
+          "startTime": "2026-01-05T06:50:10Z"
+        },
+        {
+          "travelDuration": "91s",
+          "travelDistanceMeters": 292,
+          "waitDuration": "0s",
+          "totalDuration": "91s",
+          "startTime": "2026-01-05T06:50:28Z"
+        },
+        {
+          "travelDuration": "1s",
+          "travelDistanceMeters": 4,
+          "waitDuration": "0s",
+          "totalDuration": "1s",
+          "startTime": "2026-01-05T06:51:59Z"
+        },
+        {
+          "travelDuration": "51s",
+          "travelDistanceMeters": 197,
+          "waitDuration": "0s",
+          "totalDuration": "51s",
+          "startTime": "2026-01-05T06:52:00Z"
+        },
+        {
+          "travelDuration": "2s",
+          "travelDistanceMeters": 7,
+          "waitDuration": "0s",
+          "totalDuration": "2s",
+          "startTime": "2026-01-05T06:52:51Z"
+        },
+        {
+          "travelDuration": "3s",
+          "travelDistanceMeters": 11,
+          "waitDuration": "0s",
+          "totalDuration": "3s",
+          "startTime": "2026-01-05T06:52:53Z"
+        },
+        {
+          "travelDuration": "12s",
+          "travelDistanceMeters": 36,
+          "waitDuration": "0s",
+          "totalDuration": "12s",
+          "startTime": "2026-01-05T06:52:56Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:53:08Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:53:08Z"
+        },
+        {
+          "travelDuration": "7s",
+          "travelDistanceMeters": 21,
+          "waitDuration": "0s",
+          "totalDuration": "7s",
+          "startTime": "2026-01-05T06:53:08Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:53:15Z"
+        },
+        {
+          "travelDuration": "4s",
+          "travelDistanceMeters": 13,
+          "waitDuration": "0s",
+          "totalDuration": "4s",
+          "startTime": "2026-01-05T06:53:15Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:53:19Z"
+        },
+        {
+          "travelDuration": "0s",
+          "travelDistanceMeters": 1,
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:53:19Z"
+        },
+        {
+          "travelDuration": "18s",
+          "travelDistanceMeters": 41,
+          "waitDuration": "0s",
+          "totalDuration": "18s",
+          "startTime": "2026-01-05T06:53:19Z"
+        },
+        {
+          "travelDuration": "7s",
+          "travelDistanceMeters": 28,
+          "waitDuration": "0s",
+          "totalDuration": "7s",
+          "startTime": "2026-01-05T06:53:37Z"
+        },
+        {
+          "travelDuration": "23s",
+          "travelDistanceMeters": 69,
+          "waitDuration": "0s",
+          "totalDuration": "23s",
+          "startTime": "2026-01-05T06:53:44Z"
+        },
+        {
+          "travelDuration": "10s",
+          "travelDistanceMeters": 23,
+          "waitDuration": "0s",
+          "totalDuration": "10s",
+          "startTime": "2026-01-05T06:54:07Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:54:17Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:54:17Z"
+        },
+        {
+          "travelDuration": "5s",
+          "travelDistanceMeters": 17,
+          "waitDuration": "0s",
+          "totalDuration": "5s",
+          "startTime": "2026-01-05T06:54:17Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:54:22Z"
+        },
+        {
+          "travelDuration": "18s",
+          "travelDistanceMeters": 59,
+          "waitDuration": "0s",
+          "totalDuration": "18s",
+          "startTime": "2026-01-05T06:54:22Z"
+        },
+        {
+          "travelDuration": "22s",
+          "travelDistanceMeters": 48,
+          "waitDuration": "0s",
+          "totalDuration": "22s",
+          "startTime": "2026-01-05T06:54:40Z"
+        },
+        {
+          "travelDuration": "43s",
+          "travelDistanceMeters": 110,
+          "waitDuration": "0s",
+          "totalDuration": "43s",
+          "startTime": "2026-01-05T06:55:02Z"
+        },
+        {
+          "travelDuration": "39s",
+          "travelDistanceMeters": 92,
+          "waitDuration": "0s",
+          "totalDuration": "39s",
+          "startTime": "2026-01-05T06:55:45Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:56:24Z"
+        },
+        {
+          "travelDuration": "3s",
+          "travelDistanceMeters": 10,
+          "waitDuration": "0s",
+          "totalDuration": "3s",
+          "startTime": "2026-01-05T06:56:24Z"
+        },
+        {
+          "travelDuration": "80s",
+          "travelDistanceMeters": 149,
+          "waitDuration": "0s",
+          "totalDuration": "80s",
+          "startTime": "2026-01-05T06:56:27Z"
+        },
+        {
+          "travelDuration": "5s",
+          "travelDistanceMeters": 21,
+          "waitDuration": "0s",
+          "totalDuration": "5s",
+          "startTime": "2026-01-05T06:57:47Z"
+        },
+        {
+          "travelDuration": "6s",
+          "travelDistanceMeters": 29,
+          "waitDuration": "0s",
+          "totalDuration": "6s",
+          "startTime": "2026-01-05T06:57:52Z"
+        },
+        {
+          "travelDuration": "54s",
+          "travelDistanceMeters": 200,
+          "waitDuration": "0s",
+          "totalDuration": "54s",
+          "startTime": "2026-01-05T06:57:58Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:58:52Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:58:52Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:58:52Z"
+        },
+        {
+          "travelDuration": "5s",
+          "travelDistanceMeters": 18,
+          "waitDuration": "0s",
+          "totalDuration": "5s",
+          "startTime": "2026-01-05T06:58:52Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:58:57Z"
+        },
+        {
+          "travelDuration": "14s",
+          "travelDistanceMeters": 28,
+          "waitDuration": "0s",
+          "totalDuration": "14s",
+          "startTime": "2026-01-05T06:58:57Z"
+        },
+        {
+          "travelDuration": "11s",
+          "travelDistanceMeters": 37,
+          "waitDuration": "0s",
+          "totalDuration": "11s",
+          "startTime": "2026-01-05T06:59:11Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:59:22Z"
+        },
+        {
+          "travelDuration": "0s",
+          "travelDistanceMeters": 1,
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T06:59:22Z"
+        },
+        {
+          "travelDuration": "15s",
+          "travelDistanceMeters": 50,
+          "waitDuration": "0s",
+          "totalDuration": "15s",
+          "startTime": "2026-01-05T06:59:22Z"
+        },
+        {
+          "travelDuration": "2s",
+          "travelDistanceMeters": 8,
+          "waitDuration": "0s",
+          "totalDuration": "2s",
+          "startTime": "2026-01-05T06:59:37Z"
+        },
+        {
+          "travelDuration": "4s",
+          "travelDistanceMeters": 11,
+          "waitDuration": "0s",
+          "totalDuration": "4s",
+          "startTime": "2026-01-05T06:59:39Z"
+        },
+        {
+          "travelDuration": "43s",
+          "travelDistanceMeters": 129,
+          "waitDuration": "0s",
+          "totalDuration": "43s",
+          "startTime": "2026-01-05T06:59:43Z"
+        },
+        {
+          "travelDuration": "8s",
+          "travelDistanceMeters": 28,
+          "waitDuration": "0s",
+          "totalDuration": "8s",
+          "startTime": "2026-01-05T07:00:26Z"
+        },
+        {
+          "travelDuration": "7s",
+          "travelDistanceMeters": 28,
+          "waitDuration": "0s",
+          "totalDuration": "7s",
+          "startTime": "2026-01-05T07:00:34Z"
+        },
+        {
+          "travelDuration": "57s",
+          "travelDistanceMeters": 180,
+          "waitDuration": "0s",
+          "totalDuration": "57s",
+          "startTime": "2026-01-05T07:00:41Z"
+        },
+        {
+          "travelDuration": "0s",
+          "waitDuration": "0s",
+          "totalDuration": "0s",
+          "startTime": "2026-01-05T07:01:38Z"
+        }
+      ],
+      "routePolyline": {
+        "points": "ax}lCihmwM@FTAZ?AN@On@A?N?DAd@?HBN@B@@@@@@@?B@l@A?\\?^?B?@@JBJFP?@FPJd@BB@B?B@D?H?N?r@?L?bBoA@nAA?F?|@@^z@?\\?ByA?M{A@C??qBR?S?oC?AoBAa@@`@@nBsCDCdBG?kA?E@KAQ?e@A_@??b@?X?X?B?L~AA?RBlCzA?fAAh@??D?D?J?H?D?B@B?BB@?@@@B@@BB?@@F@@V?B?hA?RBdB@fAAh@?V?J?T?H?LA?}@AC?A?A??AA?EMAAAAAAEC_@MCAA?ACAAGYM_@YBM@E@DfAEgADALANAJDJVFX@@@B@?B@^LDB@@@@@@DL@??@@?@?B?|@@@??W?U~@A`BG`@A@ATNHFDBDD@@@BBDTr@^v@BD@B?B@RhBHb@BnBJBJ?A@?@??A@?@?@?@?@??@@?@@@??@@??@?@@??@?@?@?@?@?@?@A@?@A??@A??@A?A@A?A?A?A?A??AA?A??AO\\Q^Ul@o@`B{@rB_@x@EHKRo@JAAQI_@QaAWKEECCAGEKIMnACNBOLoAAE?EAG@EDQF[BQV}@NFOG@I?I?IACGIECMG[W[MSOECCAGCICECA?a@K@h@?LE|@A^C\\ALIjA|AKAAAECIEu@?AAAAAA?CAA?s@@C?B]@_@D}@?MAi@U?_@B[@S@G?}@IKAk@Iq@M_BS_@Gk@I}@Kg@Ga@E?E?M?KFABABAxAHl@BfADTBX@V@R?ZBH?R@t@Dh@BF@DBBBBDTJXKJE\\Kv@QHALAZA^A@?`BAP?j@BhBHb@BpBJ@J?A@?@??A@?@?@?@?@??@@?@@@??@@??@?@@??@?@?@?@?@?@?@A@?@A??@A??@A?A@A?A?A?A?A??AA?A??AO\\Q^Ul@o@`B{@rB_@x@EHKRo@JYPGD]ZIHk@x@IJUXkA|AUVGDEBEBE?C?C?E?_B]GCq@c@Ha@BSHe@QCCAAA?AEy@G{@AOCUC_@AGGUS]?i@?h@QXEFEDA@_@FGLADA@CPM?GAA@A@KBA?A@?@A@A@CFABA@CBABA@GDONA@A@A?A@E?C@e@^CDC@CBAB?BAB?@?@?@?f@y@?u@BW@Aw@Aw@E}C?W?a@A{@?_@?O?y@?m@?M@i@?E?E?M?KFABABAJ@lAFl@BfADTBX@V@R?ZBH?R@t@Dh@BF@DBBBBD?_@?^TJBATIJE\\K?G?Fv@QHALAZA^A@?`BAP?j@BAS?CACc@}@BIBG@GBG@G@EDG?A@C?AZg@DG@E@CBO?C?M?CASACAEAA@@@D@B@RdB?l@BbADcAE?iB?i@?s@H?HAj@?D@F@\\?AH@IPwAHiAF@GAHgA@KHoADe@BIBSDQBKVgBH[Ry@`@mB@EA??AA?AAA?AAA?AAAAA??AA?AAA?aB[WCGA]E_@CWAYA?Z?J?vB?H@j@@d@AvB?J@hACvACnAw@AsABK?@f@@l@?x@?NgA@E?C?C@A@QLA?A@C?A?aAMC~@Ad@?FEt@Du@?G@e@B_A@e@AC?CAICUAM?QAg@?UiAGEx@?@?@?@A@A@A@A?A?A@q@?M?GAAAC?ACCAAA?ACA?CAC?C?E?I?K?E?Ei@?aA@E?AaDXAY@{A?A?_B@}@?M?CLG`@E\\AN?N?T?XgAAc@?Y?@D@B@D@BBDRR@B@??@@B?B?@?B?RY?C?u@@?M?LUCKM?J?D?T?S?G_AK~@JBgB_@MICIEKG]_@i@_@e@YSMQOKMKMISIUKWBECD@DHPHTHRJLJLPNRLd@Xh@^\\^JFHDHB^LJBPDB}@?A?A@?@C@?@A@?^?B@TB@??A?A@IBs@JAp@EMgBXAY@QB[DCsBKKJ?p@BAV@Wn@@N?b@@p@B?V?WTAdA?J?Aj@?S@WvA@?qBAi@AO?I?K?K?G?CDs@aB@I?uA@cDBC?ABABA@KRe@Q?H?Ii@k@G@?@@A@ERk@DINGFA@?A?G@C@GGFQDKLYb@qAn@kB?CVLTD@?A?UEWM?Bo@jBc@pAMXQj@EHd@\\"
+      },
+      "metrics": {
+        "performedShipmentCount": 186,
+        "travelDuration": "3698s",
+        "waitDuration": "0s",
+        "delayDuration": "0s",
+        "breakDuration": "0s",
+        "visitDuration": "0s",
+        "totalDuration": "3698s",
+        "travelDistanceMeters": 11307,
+        "performedMandatoryShipmentCount": 186
+      },
+      "routeCosts": {
+        "model.vehicles.fixed_cost": 25,
+        "model.vehicles.cost_per_kilometer": 11.307
+      },
+      "routeTotalCost": 36.307,
+      "vehicleFullness": {
+        "maxFullness": 0.44023809523809526,
+        "activeSpan": 0.44023809523809526
+      }
+    },
+    {
+      "vehicleIndex": 2,
+      "vehicleLabel": "vehicle_2"
+    },
+    {
+      "vehicleIndex": 3,
+      "vehicleLabel": "vehicle_3"
+    },
+    {
+      "vehicleIndex": 4,
+      "vehicleLabel": "vehicle_4"
+    },
+    {
+      "vehicleIndex": 5,
+      "vehicleLabel": "vehicle_5"
+    }
+  ],
+  "metrics": {
+    "aggregatedRouteMetrics": {
+      "performedShipmentCount": 186,
+      "travelDuration": "3698s",
+      "waitDuration": "0s",
+      "delayDuration": "0s",
+      "breakDuration": "0s",
+      "visitDuration": "0s",
+      "totalDuration": "3698s",
+      "travelDistanceMeters": 11307,
+      "performedMandatoryShipmentCount": 186
+    },
+    "usedVehicleCount": 1,
+    "earliestVehicleStartTime": "2026-01-05T06:00:00Z",
+    "latestVehicleEndTime": "2026-01-05T07:01:38Z",
+    "totalCost": 36.307,
+    "costs": {
+      "model.vehicles.fixed_cost": 25,
+      "model.vehicles.cost_per_kilometer": 11.307
+    }
+  }
+}
